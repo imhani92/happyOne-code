@@ -1,0 +1,411 @@
+/*수정 영역*/
+/*수정*/ .btn_menu {
+    position: absolute;
+    left: 42px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: url(../images/btn_menu.png) no-repeat 50% / cover;
+    width: 33px; /*51.5*/
+    height: 30px; /*45.5*/
+}
+/*수정*/ .main_wrap {
+    width: 90%;
+    margin: 115px auto 0; /*150px auto 0*/
+    position: relative /*추가*/
+}
+.notice_slide_wrap {
+    background: linear-gradient(135deg, #2d2d7a 46%,#1fbbbf 100%);
+    border-radius: 40px;
+    height: 50px; /*80*/
+    position: relative;
+    padding: 0 121px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+.notice_slide {
+    width: 100%;
+    height: 40px; /*80*/
+    line-height: 47px; /*80*/
+}
+.slide_list {
+    font-size: 16px; /*24*/
+    font-weight: 500;
+    height: 100%;
+}
+.icon_notice {
+    background: url(../images/icon_notice.png) no-repeat 50% / cover;
+    width: 25px; /*45*/
+    height: 20px; /*20*/
+    position: absolute;
+    left: 51.5px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.main_info_wrap {
+    background: #f2f2f2;
+    border-radius: 41.5px;
+    padding: 35px 41px; /*55px 51px*/
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    width: 60%;
+}
+
+.info_title {
+    font-size: 20px; /*25*/
+    color: #222225;
+    margin-top: 13.5px;
+}
+.info_bottom {
+    text-align: right;
+    margin-top: 70px;
+}
+.utilize {
+    font-family: 'Roboto', sans-serif;
+    color: #2d2d7a;
+    font-size: 30px; /*60*/
+    font-weight: 700;
+}
+
+.icon_charge {
+    display: inline-block;
+    background: url(../images/icon_plus.png) no-repeat 50% / cover;
+    width: 10px; /*20*/
+    height: 11px; /*21*/
+    margin: 0 0 5px 8px; /*0 0 10px 16px*/
+}
+.order_history, .sales_status {
+    display: block;
+    background: #e0e0e0;
+    border-radius: 25px;
+    font-size: 18px; /*24*/
+    text-align: center;
+    width: 110%; /*195px*/
+    height: 50px;
+    line-height: 50px;
+    margin: 0 auto;
+}
+.order_icon, .sales_icon {
+    display: inline-block;
+    position: relative;
+    top: 1px; /*2px*/
+}
+.order_icon {
+    background: url(../images/icon_order-history.png) no-repeat 50% / cover;
+    width: 16.5px; /*23.5*/
+    height: 17.5px; /*24.5*/
+}
+.sales_icon {
+    background: url(../images/icon_sales-status.png) no-repeat 50% / cover;
+    width: 16px; /*23*/
+    height: 16px; /*23*/
+}
+.btns_wrap {
+    margin-top: 28.5px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column; /*추가!*/
+    position: absolute; /*추가!*/
+    right: 0; /*추가!*/
+    top: 50px; /*추가!*/
+    width: 37%; /*추가*/
+}
+.btn_com {
+    display: inline-block;
+    width: 100%; /*31%*/
+    height: 65px; /*210px*/
+    /*text-align: center;*/ /*삭제*/
+    border-radius: 21.5px; /*41.5*/
+    background: #f2f2f2;
+    font-size: 18px; /*24*/
+    color: #222225;
+    font-weight: 500;
+}
+/*추가*/ .btn_com ~ .btn_com {
+    margin-top: 17px;
+}
+.m_icon, .c_icon, .s_icon {
+    margin: 0; /*45px auto 20px*/
+    display: inline-block; /*추가*/
+    position: relative; /*추가*/
+    top: 12px; /*추가*/
+    left: 48px; /*추가*/
+}
+.m_icon {
+    background: url(../images/icon_manual.png) no-repeat 50% / cover;
+    width: 41px; /*71*/
+    height: 42.5px; /*72.5*/
+}
+.c_icon {
+    background: url(../images/icon_charging.png) no-repeat 50% / cover;
+    width: 47px; /*80.5*/
+    height: 42.5px; /*72.5*/
+}
+.s_icon {
+    background: url(../images/icon_service-center.png) no-repeat 50% / cover;
+    width: 51px; /*99.5*/
+    height: 38px; /*74*/
+}
+.m_txt { /*섹션3 영역 - p태그에 클래스 추가 부탁드립니다.*/
+    display: inline; /*추가*/
+    position: relative; /*추가*/
+    left: 55px; /*추가*/
+}
+/*추가*/ .btn_charging > .m_txt,
+.btn_manual > .m_txt {
+    bottom: 1px;
+}
+.automatic_wrap {
+    display: block;
+    margin-top: 30px;
+    height: 70px; /*105*/
+    border-radius: 17px;
+    background: #242043;
+    color: #fff;
+    font-size: 20px; /*26*/
+    line-height: 70px; /*105*/
+    text-align: center;
+    font-weight: 500;
+    position: relative;
+}
+.btn_go {
+    background: url(../images/btn_arrow_right.png) no-repeat 50% / cover;
+    width: 28px; /*48*/
+    height: 28px; /*48*/
+    position: absolute;
+    right: 64px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.mySwiper {
+    overflow: hidden;
+    margin-top: 38px; /*58*/
+    position: relative;
+    margin-bottom: 294px; /*400*/
+}
+/*.swiper-slide .slide_go {
+    display: block;
+    height: 140px;
+    background: url(../images/slide1.jpg) no-repeat 50% / cover;
+    
+}*/
+
+
+@media screen and (max-width:460px) {
+    .main_info_wrap {
+        border-radius: 20.5px;
+        padding: 27.5px 25.5px;
+        margin-top: 15px;
+        width: 100%; /*변경*/
+    }
+    .btns_wrap {
+        margin-top: 14px;
+        position: static; /*추가*/
+        flex-direction: row; /*추가*/
+        width: 100%;
+    }
+    /*추가*/ .btn_com ~ .btn_com {
+        margin-top: 0;
+    }
+    .btn_com {
+        width: 31%; /*추가*/
+        height: 105px;
+        border-radius: 20.5px;
+        font-size: 12px;
+    }
+    .m_icon, .c_icon, .s_icon {
+        display: block;
+        margin: 22.5px auto 10px;
+        top: 0;
+        left: 0;
+    }
+    /*추가*/ .m_txt {
+        display: block;
+        text-align: center;
+        position: relative;
+        left: 0; /*추가*/
+    }
+    /*추가*/ .btn_charging > .m_txt,
+    .btn_manual > .m_txt {
+        bottom: 0px;
+    }
+    .order_icon, .sales_icon {
+        top: 1px;
+    }
+}
+
+
+
+
+
+
+
+
+/*---------------------------------*/
+/*섹션1영역*/
+.slide_list > .list_go {
+    color: #fff;
+}
+
+/*섹션2영역*/
+.info_right {
+    width: 50%;
+}
+.line {
+    display: inline-block;
+    width: 2px;
+    height: 159px;
+    background: #d6d6d6;
+}
+.info_left {
+    width: 35%;
+    padding: 9px 0;
+}
+.order_history {
+    margin-bottom: 35px;
+}
+.order_txt {
+    color: #505050;
+}
+
+/*섹션3영역*/
+
+
+/*섹션4영역*/
+
+/*섹션5영역*/
+.swiper-slide .slide_go .banner {
+    width: 100%;
+}
+.swiper-pagination-fraction {
+    width: 54px;
+    height: 26px;
+    line-height: 24px;
+    font-weight: 500;
+    border-radius: 13px;
+    background: rgba(0,0,0,.50);
+    color: #fff;
+    right: 51px;
+    left: auto;
+    bottom: 30px;
+    font-size: 17px;
+}
+
+@media screen and (max-width:460px) {
+    /*섹션1영역*/
+    .btn_menu {
+        left: 21px;
+        width: 25.5px;
+        height: 22.5px;
+    }
+    .main_wrap {
+        margin: 75px auto 0;
+    }
+    .notice_slide_wrap {
+        border-radius: 20px;
+        height: 40px;
+        padding: 0 60.5px;
+    }
+    .icon_notice {
+        width: 22.5px;
+        height: 20px;
+        left: 25.5px;
+    }
+    .notice_slide {
+        height: 40px;
+        line-height: 40px;
+    }
+    .slide_list {
+        font-size: 12px;
+    }
+    
+    /*섹션2영역*/
+    .info_title {
+        font-size: 12.5px;
+        margin-top: 6.5px;
+    }
+    .info_bottom {
+        margin-top: 20px;
+    }
+    .utilize {
+        font-size: 30px;
+    }
+    .icon_charge {
+        width: 10px;
+        height: 10.5px;
+        margin: 0 0 5px 8px;
+    }
+    .line {
+        width: 1px;
+        height: 79.5px;
+    }
+    .info_left {
+        padding: 4.5px 0;
+    }
+    .order_history, .sales_status {
+        border-radius: 12.5px;
+        font-size: 12px;
+        width: 97.5px;
+        height: 25px;
+        line-height: 25px;
+    }
+    .order_history {
+        margin-bottom: 17.5px;
+    }
+    .order_icon {
+        width: 11.5px;
+        height: 12.5px;
+    }
+    .sales_icon {
+        width: 11.5px;
+        height: 11.5px;
+    }
+    
+    /*섹션3영역*/
+    .m_icon {
+        width: 35.5px;
+        height: 36px;
+    }
+    .c_icon {
+        width: 40px;
+        height: 36px;
+    }
+    .s_icon {
+        width: 49.5px;
+        height: 37px;
+    }
+    
+    /*섹션4영역*/
+    .automatic_wrap {
+        margin-top: 15px;
+        height: 52.5px;
+        border-radius: 8.5px;
+        font-size: 13px;
+        line-height: 52.5px;
+    }
+    .btn_go {
+        width: 24px;
+        height: 24px;
+        right: 32px;
+    }
+    
+    /*섹션5영역*/
+    .mySwiper {
+        margin-top: 29px;
+        margin-bottom: 200px;
+    }
+    .swiper-pagination-fraction {
+        width: 34px;
+        height: 16px;
+        line-height: 15px;
+        border-radius: 9px;
+        right: 25.5px;
+        bottom: 15px;
+        font-size: 8.5px;
+    }
+    
+}
+
+
+

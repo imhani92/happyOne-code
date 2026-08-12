@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+        <title>해피원</title>
+        <!--css-->
+        <link href="css/swiper-bundle.css" rel="stylesheet">
+        <link href="css/common.css" rel="stylesheet">
+        <link href="css/main.css" rel="stylesheet">
+        <!--js-->
+        <script src="js/jquery-3.5.1.min.js"></script>
+        <script src="js/swiper.min.js"></script>
+        <script src="js/common.js"></script>
+        <script src="js/main.js"></script>
+    </head>
+    <body>
+        <!--헤더영역-->
+        <div class="header">
+            <div class="btn_menu"></div>
+            <h1 class="logo_contaniner">
+                <a href="main.html">
+                    <img src="images/logo.png" alt="로고" class="logo">
+                </a>
+            </h1>
+            <em class="btn_alarm"></em>
+        </div>
+        
+        <!--메인 영역-->
+        <div class="main_wrap">
+            <!--섹션1영역-->
+            <div class="notice_slide_wrap">
+                <div class="icon_notice"></div>
+                <ul class="notice_slide">
+                    <li class="slide_list">
+                        <a href="notice.html" class="list_go">[공지]  거래소 업데이트1</a>
+                    </li>
+                    <li class="slide_list">
+                        <a href="notice.html" class="list_go">[공지]  거래소 업데이트2</a>
+                    </li>
+                    <li class="slide_list">
+                        <a href="notice.html" class="list_go">[공지]  거래소 업데이트3</a>
+                    </li>
+                    <li class="slide_list">
+                        <a href="notice.html" class="list_go">[공지]  거래소 업데이트4</a>
+                    </li>
+                </ul>
+            </div>
+            
+            <!--섹션2영역-->
+            <div class="main_info_wrap">
+                <div class="info_right">
+                    <h2 class="info_title">이용권 현황</h2>
+                    <div class="info_bottom">
+                        <span class="utilize">00</span>
+                        <a href="utilize.html" class="icon_charge"></a>
+                    </div>
+                </div>
+                <em class="line"></em>
+                <div class="info_left">
+                    <a href="utilize_history.html" class="order_history">
+                        <em class="order_icon"></em>
+                        <span>주문내역</span>
+                    </a>
+                    <a href="history_sum.html" class="sales_status">
+                        <em class="sales_icon"></em>
+                        <span>매매현황</span>
+                    </a>
+                </div>
+            </div>
+            
+            <!--섹션3영역-->
+            <div class="btns_wrap">
+                <a href="manual.html" class="btn_com btn_manual">
+                    <div class="m_icon"></div>
+                    <p class="m_txt">매뉴얼</p>
+                </a>
+                <a href="utilize.html" class="btn_com btn_charging">
+                    <div class="c_icon"></div>
+                    <p class="m_txt">이용권 충전</p>
+                </a>
+                <a href="notice.html" class="btn_com btn_service">
+                    <div class="s_icon"></div>
+                    <p class="m_txt">고객센터</p>
+                </a>
+            </div>
+            
+            <!--섹션4영역-->
+            <a href="start_sale.html" class="automatic_wrap">
+                <span>해피원 자동매매하기</span>
+                <em class="btn_go"></em>
+            </a>
+        </div>
+        <!--섹션5영역-->
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide banner1">
+                    <a href="" class="slide_go">
+                        <img src="images/slide1.jpg" alt="자동매매배너" class="banner">
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a href="" class="slide_go">
+                        <img src="images/slide1.jpg" alt="자동매매배너" class="banner">
+                    </a>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+        
+        <!--하단메뉴영역-->
+        <div class="bottom_menu_wrap">
+            <ul class="bottom_menu">
+                <li class="menu_box">
+                    <a href="main.html" class="menu_com">
+                        <div class="icon_wrap">
+                            <em class="icon_home"></em>
+                        </div>
+                        <p class="menu_txt">홈</p>
+                    </a>
+                </li>
+                <li class="menu_box">
+                    <a href="start_sale.html" class="menu_com">
+                        <div class="icon_wrap">
+                            <em class="icon_trading"></em>
+                        </div>
+                        <p class="menu_txt">매매시작</p>
+                    </a>
+                </li>
+                <li class="menu_box">
+                    <a href="history_order.html" class="menu_com">
+                        <div class="icon_wrap">
+                            <em class="icon_history"></em>
+                        </div>
+                        <p class="menu_txt">거래내역</p>
+                    </a>
+                </li>
+                <li class="menu_box">
+                    <a href="mypage.html" class="menu_com">
+                        <div class="icon_wrap">
+                            <em class="icon_my"></em>
+                        </div>
+                        <p class="menu_txt">MY</p>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        
+        <!--메인메뉴 영역-->
+        <div class="main_menu">
+            <div class="menu_header">
+                <h2 class="menu_title">메뉴</h2>
+                <em class="btn_close"></em>
+            </div>
+            <div class="menu_scroll">
+                <div class="top_btn">
+                    <a href="login.html" class="login">로그인</a>
+                    <a href="join.html" class="join">회원가입</a>
+                </div>
+                <div class="menu_wrap">
+                    <div class="my_page">
+                        <div class="icon_title">
+                            <em class="my_icon"></em>
+                            <span class="my_title">My Page</span>
+                        </div>
+                        <ul class="my_menu">
+                            <li class="li_com">
+                                <a href="mypage.html" class="a_com">마이페이지</a>
+                                <i class="line2"></i>
+                                <a href="utilize.html" class="a_com a_com2">이용권</a>
+                            </li>
+                            <li class="li_com">
+                                <a href="mypage.html" class="a_com">API Key 등록</a>
+                                <i class="line2"></i>
+                                <a href="history_order.html" class="a_com a_com2">거래내역</a>
+                            </li>
+                            <li class="li_com">
+                                <a href="start_sale.html" class="a_com">자동매매하기</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="happyone">
+                        <div class="icon_title">
+                            <em class="happy_icon"></em>
+                            <span class="happy_title">HappyOne</span>
+                        </div>
+                        <ul class="happy_menu">
+                            <li class="li_com">
+                                <a href="manual.html" class="a_com">매뉴얼</a>
+                                <i class="line2"></i>
+                                <a href="notice.html" class="a_com a_com2">고객센터</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="menu_footer">
+                    <h2 class="footer_logo"></h2>
+                    <p class="email">E-mail : @.com</p>
+                    <div class="terms">
+                        <a href="" class="terms_com">사업자정보<em class="terms_arrow"></em></a>
+                        <a href="" class="terms_com">이용약관</a>
+                        <a href="" class="terms_com">개인정보취급</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!--알람 모달-->
+        <div class="alarm_modal">
+            <h2 class="alarm_title">알림창</h2>
+            <em class="alarm_close"></em>
+            <p class="alarm_txt">수신한 알림은 <span class="highlighter">00일동안 보관 후</span> <br>자동 삭제됩니다.</p>
+            <ul class="alarm_list">
+                <li class="alarm_com">
+                    <p class="alarm_time">22.00.00  오전 00:00</p>
+                    <em class="icon_alarm"></em>
+                    <span class="alarm_txt">해피원 ㅇㅇ코인거래가 체결되었습니다.</span>
+                </li>
+                <li class="alarm_com">
+                    <p class="alarm_time">22.00.00  오전 00:00</p>
+                    <em class="icon_alarm"></em>
+                    <span class="alarm_txt">해피원 ㅇㅇ코인거래가 체결되었습니다.</span>
+                </li>
+                <li class="alarm_com">
+                    <p class="alarm_time">22.00.00  오전 00:00</p>
+                    <em class="icon_alarm"></em>
+                    <span class="alarm_txt">해피원 ㅇㅇ코인거래가 체결되었습니다.</span>
+                </li>
+                <li class="alarm_com">
+                    <p class="alarm_time">22.00.00  오전 00:00</p>
+                    <em class="icon_alarm"></em>
+                    <span class="alarm_txt">해피원 ㅇㅇ코인거래가 체결되었습니다.</span>
+                </li>
+            </ul>
+        </div>
+        <div class="alarm_black"></div>
+        
+        <!--로딩화면-->
+        <!--display:none처리하고 show클래스를 갖고있을때 block처리 되게 했습니다.-->
+        <div class="loading_wrap">
+            <div class="circle_box">
+                <span class="circle circle1"></span>
+                <span class="circle circle2"></span>
+                <span class="circle circle3"></span>
+            </div>
+            <p class="loading_txt">Loading...</p>
+        </div>
+    </body>
+</html> 

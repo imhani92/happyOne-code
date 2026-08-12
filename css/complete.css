@@ -1,0 +1,21 @@
+/*수정 영역*/
+.tab_menu.complete {
+    border-bottom: 3px solid #2d2d7a; /*5px*/
+}
+
+
+
+
+/*-------------------------*/
+.btn_second {
+    margin-left: -47px;
+}
+
+@media screen and (max-width:460px) {
+    .tab_menu.complete {
+        border-bottom: 2.5px solid #2d2d7a;
+    }
+    .btn_second {
+        margin-left: -23.5px;
+    }
+}

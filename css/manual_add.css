@@ -1,0 +1,23 @@
+.manual_wrap {padding: 42px 36px;}
+.manual_wrap .manual {display: none;}
+.manual_wrap .manual1 {display: block;}
+.m_list ~ .m_list {margin-top: 60px;}
+.img_wrap, .img_wrap img {width: 100%;}
+.img_wrap img {border: 1px solid #999;}
+.m_title {font-size: 20px; font-weight: 500; color: #2d2d7a; margin-top: 8px;}
+.num_circle {display: inline-block; width: 24px; height: 24px; background: #2d2d7a; border-radius: 50%; color: #fff; font-weight: 900; font-size: 15px; text-align: center; margin-right: 10px; position: relative; bottom: 2px;}
+.m_sub {margin: 15px 0 0 34px; font-family: 'NanumSquare'; font-weight: bold; font-size: 13px; color: #222225; line-height: 28px; letter-spacing: -0.024em; font-size: 18px;}
+.m_title + .m_sub {margin-top: 12px;}
+.guide {display: block; margin-top: 6px;}
+.indent {display: block; text-indent: 21px;}
+
+@media screen and (max-width:414px) {    
+    .manual_wrap {padding: 31px 18px;}
+    .m_list ~ .m_list {margin-top: 30px;}
+    .m_title {font-size: 15px; font-weight: 500; margin-top: 4px;}
+    .num_circle {width: 16px; height: 16px; font-size: 10px; margin-right: 5px;}
+    .m_sub {margin: 9px 0 0 20px; font-size: 13px; line-height: 20px; letter-spacing: -0.012em;}
+    .m_title + .m_sub {margin-top: 6px;}
+    .guide {margin-top: 3px;}
+    .indent {text-indent: 16px;}
+}

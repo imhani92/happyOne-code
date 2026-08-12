@@ -1,0 +1,397 @@
+/*수정 영역*/
+/*반응형 수정은 반응형 영역에 '추가' 또는 '수정'으로 표시했습니다.*/
+.trade_order_wrap {
+    margin-top: 70px; /*115*/
+    padding: 42.5px 0; /*52.5px 0*/
+    background: #f2f2f2;
+}
+.coin_box {
+    width: 90%;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 41.5px;
+    padding: 53px 97px; /*73px 87px*/
+    box-sizing: border-box;
+    box-shadow: 0px 2px 30px 0px rgba(0, 0, 0, 0.08);
+}
+.coin_img {
+    display: inline-block;
+    background: url(../images/icon_xrp.png) no-repeat 50% / cover;
+    width: 44px; /*66*/
+    height: 44px; /*66*/
+}
+.coin_name {
+    font-size: 20px; /*30*/
+    font-weight: bold;
+    color: #222225;
+    position: relative;
+    bottom: 14px; /*20*/
+    left: 10px; /*16*/
+}
+.coin_num {
+    font-size: 20px; /*33*/
+    font-weight: bold;
+    line-height: 43px; /*70*/
+}
+.trade_txt {
+    color: #505050;
+    font-size: 20px; /*30*/
+    font-weight: 500;
+    margin-top: 15px; /*35*/
+}
+.order_wrap {
+    width: 90%;
+    margin: 35px auto 250px; /*65px auto 300px*/
+}
+.amount_box {
+    padding: 0 60px; /*0 39px;*/
+    box-sizing: border-box;
+    height: 60px; /*81*/
+    line-height: 60px; /*81*/
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px; /*30*/
+    font-weight: bold;
+    color: #1f1c2f;
+}
+.amount_input {
+    padding: 0 39px;
+    position: relative;
+    margin-top: 13px; /*33*/
+}
+.input_num {
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid #e0e0e0;
+    padding: 25px 33.5px;
+    box-sizing: border-box;
+    font-size: 20px; /*29*/
+    font-weight: bold;
+}
+.won {
+    position: absolute;
+    right: 88px;
+    bottom: 25px;
+    color: #505050;
+    font-size: 20px; /*29*/
+    font-weight: bold;
+}
+.num_btn {
+    width: 30%; /*32*/
+    height: 60px; /*81*/
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    background: #fff;
+    color: #1f1c2f;
+    font-size: 20px; /*30*/
+    font-weight: bold;
+}
+.total_wrap {
+    width: 90%;
+    margin: 66px auto 0; /*86px auto 0;*/
+    font-size: 22px; /*32*/
+    font-weight: bold;
+    color: #2d2d7a;
+    display: flex;
+    justify-content: space-between;
+}
+.total_num {
+    font-size: 24px; /*35*/
+}
+/*D타입 영역*/
+.icon_setting {
+    display: inline-block;
+    background: url(../images/icon_setting.png) no-repeat 50% / cover;
+    width: 19px; /*29*/
+    height: 21px; /*31*/
+    position: relative;
+    top: 3px; /*4*/
+}
+.icon_clock {
+    display: inline-block;
+    background: url(../images/icon_clock.png) no-repeat 50% / cover;
+    width: 18px; /*28*/
+    height: 17.5px; /*27.5*/
+    position: relative;
+    top: 1px; /*3*/
+}
+
+/*타이머 영역*/
+.timer_modal {
+    width: 70%; /*90*/
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 55px;
+    padding: 80px 72.5px 80px; /*104px 63.5px 92.5px;*/
+    background: #fff;
+    z-index: 11;
+    box-sizing: border-box;
+    display: none;
+}
+.timer_close {
+    position: absolute;
+    right: 52px;
+    top: 46px;
+    background: url(../images/btn_close.png) no-repeat 50% / cover;
+    width: 27px; /*47*/
+    height: 27px; /*47*/
+}
+.D_img {
+    background: url(../images/type_D.png) no-repeat 50% / cover;
+    width: 70px; /*110*/
+    height: 70px; /*110*/
+    margin: 0 auto;
+}
+.timer_title {
+    font-size: 20px; /*40*/
+    font-weight: bold;
+    color: #2b2b2b;
+    text-align: center;
+    margin-top: 10px; /*30*/
+}
+.timer_wrap {
+    margin-top: 35px; /*45*/
+    text-align: center;
+    font-size: 20px; /*30*/
+    font-weight: bold;
+    color: #505050;
+}
+.timer {
+    width: 44px; /*88*/
+    height: 50px; /*102*/
+    border: 4px solid #e0e0e0;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 24px; /*55*/
+    font-weight: bold;
+    color: #505050;
+}
+.timer ~ .timer {
+    margin-left: 10px; /*18*/
+}
+.time {
+    margin-left: 5px; /*10*/
+    /*position: relative;
+    top: 10px;*/ /*삭제*/
+}
+.timer_txt {
+    display: inline-block;
+    font-size: 20px; /*30*/
+    font-weight: 500;
+    color: #2b2b2b;
+    position: relative;
+    left: 50%;
+    top: 36px; /*68*/
+    transform: translateX(-50%);
+}
+.btn_chk {
+    border: none;
+    border-radius: 52px;
+    background: #242042;
+    color: #fff;
+    font-size: 20px; /*30*/
+    font-weight: bold;
+    width: 100%;
+    height: 60px; /*104*/
+    /*margin-top: 164px;*/ /*삭제*/
+    margin: 100px auto 0; /*추가*/
+    display: block; /*추가*/
+}
+
+
+
+
+
+
+
+
+
+
+/*-------------------------*/
+/*주문 영역*/
+.coin_info {
+    display: flex;
+    justify-content: space-between;
+}
+.plus {
+    color: #c31844;
+}
+.amount_box1 {
+    border: 2px solid #e0e0e0;
+    background: #f2f2f2;
+    border-radius: 10px;
+}
+.amount {
+    color: #505050;
+}
+.input_num:focus {
+    outline: none;
+}
+.num_btn_wrap {
+    padding: 0 39px;
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/*D타입 영역*/
+.type_info {
+    display: flex;
+    justify-content: space-between;
+}
+
+/*타이머 설정 영역*/
+.timer_modal.show {
+    display: block;
+}
+.timer_black {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(43,43,43,.80);
+    z-index: 10;
+    display: none;
+}
+.timer_black.show {
+    display: block;
+}
+
+
+@media screen and (max-width:460px) {
+    /*주문 영역*/
+    .trade_order_wrap {
+        margin-top: 57.5px;
+        padding: 26px 0;
+    }
+    .coin_box {
+        border-radius: 20.5px;
+        padding: 36.5px 43.5px;
+        box-shadow: 0px 2px 15px 0px rgba(0, 0, 0, 0.08);
+    }
+    .coin_img {
+        width: 33px;
+        height: 33px;
+    }
+    .coin_name {
+        font-size: 15px;
+        bottom: 10px;
+        left: 8px;
+    }
+    .coin_num {
+        font-size: 16.5px;
+        line-height: 35px;
+    }
+    .trade_txt {
+        font-size: 15px;
+        margin-top: 17.5px;
+    }
+    .order_wrap {
+        margin: 32.5px auto 150px;
+    }
+    .amount_box {
+        padding: 0 19.5px;
+        height: 40.5px;
+        line-height: 40.5px;
+        font-size: 15px;
+    }
+    .amount_box1 {
+        border: 1px solid #e0e0e0;
+        border-radius: 5px;
+    }
+    .amount_input {
+        padding: 0 19.5px;
+        margin-top: 16.5px;
+    }
+    .input_num {
+        border-bottom: 1px solid #e0e0e0;
+        padding: 12.5px 16.5px;
+        font-size: 14.5px;
+    }
+    .won {
+        right: 44px;
+        bottom: 12.5px;
+        font-size: 14.5px;
+    }
+    .num_btn_wrap {
+        padding: 0 19.5px;
+        margin-top: 20px;
+    }
+    .num_btn {
+        height: 40.5px;
+        border: 1px solid #e0e0e0;
+        border-radius: 5px;
+        font-size: 15px;
+    }
+    .total_wrap {
+        margin: 43px auto 0;
+        font-size: 16px;
+    }
+    .total_num {
+        font-size: 17.5px;
+    }
+    
+    /*D타입 영역*/
+    .icon_setting {
+        width: 14.5px;
+        height: 15.5px;
+        top: 2px;
+    }
+    .icon_clock {
+        width: 14px;
+        height: 13.5px;
+        top: 1.5px;
+    }
+    
+    /*타이머 설정 영역*/
+    .timer_modal {
+        border-radius: 27.5px;
+        padding: 52px 31.5px 46px;
+        width: 90%; /*추가*/
+    }
+    .timer_close {
+        right: 26px;
+        top: 23px;
+        width: 23.5px;
+        height: 23.5px;
+    }
+    .D_img {
+        width: 55px;
+        height: 55px;
+    }
+    .timer_title {
+        font-size: 20px;
+        margin-top: 15px;
+    }
+    .timer_wrap {
+        margin-top: 22.5px;
+        font-size: 15px;
+    }
+    .timer {
+        width: 44px;
+        height: 51px;
+        border: 2px solid #e0e0e0;
+        border-radius: 2.5px;
+        font-size: 27.5px;
+    }
+    .timer ~ .timer {
+        margin-left: 9px;
+    }
+    .time {
+        margin-left: 5px;
+        top: 5px;
+    }
+    .timer_txt {
+        font-size: 15px;
+        top: 34px;
+    }
+    .btn_chk {
+        border-radius: 26px;
+        font-size: 15px;
+        height: 52px;
+        margin-top: 82px;
+    }
+}

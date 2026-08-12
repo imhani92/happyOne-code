@@ -1,0 +1,99 @@
+/*수정 영역*/
+.notice_wrap {
+    margin-top: 171px; /*259*/
+}
+.tab_menu.notice {
+    border-bottom: 3px solid #2d2d7a;
+}
+.notice_top {
+    padding: 42px 35px; /*62px 35px*/
+    border-bottom: 2px solid #e0e0e0;
+}
+.notice_title {
+    font-size: 18px; /*25*/
+    font-weight: 500;
+    display: inline-block;
+    width: 620px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #222225;
+}
+.arrow {
+    display: inline-block;
+    background: url(../images/arrow_down.png) no-repeat 50% / cover;
+    width: 25px; /*40*/
+    height: 25px; /*40*/
+    vertical-align: top;
+    position: absolute;
+    right: 35px;
+}
+.con_title {
+    font-size: 18px; /*24*/
+    font-weight: bold;
+    margin-bottom: 18px; /*24*/
+}
+.content {
+    font-size: 16px; /*24*/
+    color: #222225;
+}
+.notice_content {
+    background: #f2f2f2;
+    padding: 45px 35px; /*65px 35px;*/
+    border-bottom: 2px solid #e0e0e0;
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*---------------------------------*/
+.arrow.change {
+    background: url(../images/arrow_up.png) no-repeat 50% / cover;
+}
+.notice_content.show {
+    display: block;
+}
+
+@media screen and (max-width:460px) {
+    .notice_wrap {
+        margin-top: 129.5px;
+    }
+    .tab_menu.notice {
+        border-bottom: 2.5px solid #2d2d7a;
+    }
+    .notice_top {
+        padding: 31px 17.5px;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    .notice_title {
+        font-size: 12.5px;
+        width: 310px;
+    }
+    .arrow {
+        width: 20px;
+        height: 20px;
+        right: 17.5px;
+    }
+    .notice_content {
+        padding: 32.5px 17.5px;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    .con_title {
+        font-size: 12px;
+        margin-bottom: 12px;
+    }
+    .content {
+        font-size: 12px;
+    }
+}

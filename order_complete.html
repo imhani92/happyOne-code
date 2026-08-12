@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+        <title>해피원</title>
+        <!--css-->
+        <link href="css/common.css" rel="stylesheet">
+        <link href="css/order_complete.css" rel="stylesheet">
+        <!--js-->
+        <script src="js/jquery-3.5.1.min.js"></script>
+        <script src="js/common.js"></script>
+    </head>
+    <body>
+        <!--헤더영역-->
+        <div class="header">
+            <div class="btn_back"></div>
+            <h1 class="logo_contaniner">
+                <a href="main.html">
+                    <img src="images/logo.png" alt="로고" class="logo">
+                </a>
+            </h1>
+            <em href="" class="btn_alarm"></em>
+        </div>
+        
+        <!--주문완료 영역-->
+        <div class="complete_wrap">
+            <div class="info_box">
+                <div class="complete_title">
+                    <div class="icon_chk"></div>
+                    <p class="complete_txt">주문완료</p>
+                </div>
+                <div class="bottom_info">
+                    <div class="type_info">
+                        <div>
+                            <em class="coin_img"></em>
+                            <span class="coin_name2">XRP</span>
+                        </div>
+                        <p class="type_name">A타입</p>
+                    </div>
+                    <p class="time_info">00 / 00 월 00:00 - 00 / 00 수 00:00</p>
+                    <div class="num_info">
+                        <span>주문번호</span>
+                        <span class="order_num2">00000</span>
+                    </div>
+                    <div class="num_info">
+                        <span>주문금액</span>
+                        <span class="order_num2">
+                            KRW <i class="normal">00,000</i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <a href="history_order.html" class="btn_go">거래내역</a>
+        </div>
+        
+        <!--하단메뉴영역-->
+        <div class="bottom_menu_wrap">
+            <ul class="bottom_menu">
+                <li class="menu_box">
+                    <a href="main.html" class="menu_com">
+                        <div class="icon_wrap">
+                            <em class="icon_home"></em>
+                        </div>
+                        <p class="menu_txt">홈</p>
+                    </a>
+                </li>
+                <li class="menu_box">
+                    <a href="start_sale.html" class="menu_com">
+                        <div class="icon_wrap">
+                            <em class="icon_trading"></em>
+                        </div>
+                        <p class="menu_txt">매매시작</p>
+                    </a>
+                </li>
+                <li class="menu_box">
+                    <a href="history_order.html" class="menu_com">
+                        <div class="icon_wrap">
+                            <em class="icon_history"></em>
+                        </div>
+                        <p class="menu_txt">거래내역</p>
+                    </a>
+                </li>
+                <li class="menu_box">
+                    <a href="mypage.html" class="menu_com">
+                        <div class="icon_wrap">
+                            <em class="icon_my"></em>
+                        </div>
+                        <p class="menu_txt">MY</p>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        
+        <!--알람 모달-->
+        <div class="alarm_modal">
+            <h2 class="alarm_title">알림창</h2>
+            <em class="alarm_close"></em>
+            <p class="alarm_txt">수신한 알림은 <span class="highlighter">00일동안 보관 후</span> <br>자동 삭제됩니다.</p>
+            <ul class="alarm_list">
+                <li class="alarm_com">
+                    <p class="alarm_time">22.00.00  오전 00:00</p>
+                    <em class="icon_alarm"></em>
+                    <span class="alarm_txt">해피원 ㅇㅇ코인거래가 체결되었습니다.</span>
+                </li>
+                <li class="alarm_com">
+                    <p class="alarm_time">22.00.00  오전 00:00</p>
+                    <em class="icon_alarm"></em>
+                    <span class="alarm_txt">해피원 ㅇㅇ코인거래가 체결되었습니다.</span>
+                </li>
+                <li class="alarm_com">
+                    <p class="alarm_time">22.00.00  오전 00:00</p>
+                    <em class="icon_alarm"></em>
+                    <span class="alarm_txt">해피원 ㅇㅇ코인거래가 체결되었습니다.</span>
+                </li>
+                <li class="alarm_com">
+                    <p class="alarm_time">22.00.00  오전 00:00</p>
+                    <em class="icon_alarm"></em>
+                    <span class="alarm_txt">해피원 ㅇㅇ코인거래가 체결되었습니다.</span>
+                </li>
+            </ul>
+        </div>
+        <div class="alarm_black"></div>
+        
+        <!--로딩페이지-->
+        <div class="loading_wrap">
+            <div class="circle_box">
+                <span class="circle circle1"></span>
+                <span class="circle circle2"></span>
+                <span class="circle circle3"></span>
+            </div>
+            <p class="loading_txt">Loading...</p>
+        </div>
+        <div class="alarm_black"></div>
+    </body>
+</html> 

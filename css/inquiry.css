@@ -1,0 +1,281 @@
+/*수정 영역*/
+.inquiry_wrap {
+    margin: 171px 0 160px; /*259px 0 160px;*/
+}
+.list_com {
+    display: flex;
+    justify-content: space-between;
+    padding: 37px 31px; /*47.5px 31px*/
+    border-bottom: 2px solid #e0e0e0;
+}
+.lock_icon {
+    display: inline-block;
+    background: url(../images/lock_icon.png) no-repeat 50% / cover;
+    width: 18px; /*26*/
+    height: 23px; /*34*/
+}
+.size_ch {
+    font-size: 18px; /*25*/
+    font-weight: bold;
+    color: #222225;
+}
+.in_title {
+    display: inline-block;
+    width: 334px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    margin-left: 8px; /*15*/
+}
+.bottom_txt {
+    margin-top: 12px; /*18*/
+}
+.list_right {
+    display: flex;
+    margin-top: 15px; /*22*/
+}
+.reply.none_reply {
+    background: #fff;
+    border: 3px solid #2d2d7a;
+    box-sizing: border-box;
+    color: #2d2d7a;
+    line-height: 29px; /*42*/
+}
+.reply {
+    width: 80px; /*120*/
+    height: 35px; /*50*/
+    border-radius: 25px;
+    background: #2d2d7a;
+    font-size: 16px; /*25*/
+    font-weight: 500;
+    color: #fff;
+    text-align: center;
+    line-height: 35px; /*50*/
+}
+.arrow {
+    background: url(../images/arrow_down.png) no-repeat 50% / cover;
+    width: 30px; /*40*/
+    height: 30px; /*40*/
+    margin: 2px 0 0 32.5px; /*5px 0 0 32.5px;*/
+}
+.list_detail {
+    background: #f2f2f2;
+    padding: 47.5px 38px 60px; /*67.5px 48px 100px;*/
+    font-size: 18px; /*24*/
+    display: none;
+    border-bottom: 2px solid #e0e0e0;
+}
+.content > .in_title {
+    vertical-align: bottom;
+    margin-left: 0;
+    width: 80%;
+}
+.re {
+    padding: 28px 0 0 11px; /*38px 0 0 11px;*/
+    border-top: 2px solid #cccccc;
+    position: relative;
+}
+.re_icon {
+    display: inline-block;
+    background: url(../images/icon_reply.png) no-repeat 50% / cover;
+    width: 18.5px; /*28.5px*/
+    height: 19.5px; /*30.5px*/
+}
+.con_txt {
+    line-height: 30px; /*37.5*/
+    letter-spacing: -0.050em;
+    margin-top: 20px; /*35*/
+    margin-bottom: 40px; /*88*/
+}
+
+
+
+
+
+
+.btn_write {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 100px; /*160*/
+    background: #242043;
+    color: #fff;
+    font-weight: bold;
+    font-size: 20px; /*32*/
+    line-height: 100px; /*160*/
+    text-align: center;
+    border: none;
+}
+
+
+/*---------------------------------*/
+.color_ch {
+    color: #7e7e7e;
+}
+.etc {
+    display: inline-block;
+    margin: 0 15px;
+    font-style: normal;
+    width: 2px;
+    height: 16px;
+    background: #7e7e7e;
+}
+.arrow.change {
+    background: url(../images/arrow_up.png) no-repeat 50% / cover;
+}
+.list_detail.show {
+    display: block;
+}
+.content {
+    font-family: 'NanumSquare', sans-serif;
+    
+}
+.blod {
+    font-weight: 900;
+}
+.q {
+    font-style: normal;
+    color: #2d2d7a;
+}
+.re_a {
+    color: #2d2d7a; 
+}
+.manager {
+    font-weight: 500;
+}
+.date {
+    position: absolute;
+    right: 9px;
+    top: 50px;
+    color: #505050;
+    font-weight: 500;
+}
+.re_content {
+    margin: 43px 0 0 30px;
+}
+
+/*문의내역 없음 영역*/
+.none_inquiry_wrap {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+}
+.chk_img {
+    background: url(../images/icon_complete.png) no-repeat 50% / cover;
+    width: 37px;
+    height: 28.5px;
+    margin: 0 auto;
+}
+.none_txt {
+    font-size: 30px;
+    color: #222225;
+    margin-top: 30px;
+}
+
+
+
+
+@media screen and (max-width:460px) {
+    .btn_write {
+        height: 80px;
+        font-size: 16px;
+        line-height: 80px;
+    }
+    .inquiry_wrap {
+        margin: 130px 0 80px;
+    }
+    .list_com {
+        padding: 23.5px 15.5px;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    .lock_icon {
+        width: 13px;
+        height: 17px;
+    }
+    .size_ch {
+        font-size: 12.5px;
+    }
+    .etc {
+        margin: 0 7.5px;
+        width: 1px;
+        height: 8px;
+    }
+    .bottom_txt {
+        margin-top: 9px;
+    }
+    .in_title {
+        width: 167px;
+        margin-left: 7.5px;
+    }
+    .list_right {
+        margin-top: 11px;
+    }
+    .reply {
+        width: 60px;
+        height: 25px;
+        border-radius: 12.5px;
+        font-size: 12.5px;
+        line-height: 25px;
+    }
+    .reply.none_reply {
+        border: 1.5px solid #2d2d7a;
+        line-height: 21px;
+    }
+    .arrow {
+        width: 20px;
+        height: 20px;
+        margin: 2.5px 0 0 16px;
+    }
+    .list_detail {
+        padding: 33.5px 24px 50px;
+        font-size: 12px;
+        font-size: 12px;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    .con_txt {
+        line-height: 18.5px;
+        margin-top: 17.5px;
+        margin-bottom: 44px;
+    }
+    .re {
+        padding: 19px 0 0 5.5px;
+        border-top: 1px solid #cccccc;
+    }
+    .re_icon {
+        width: 14px;
+        height: 15px;
+    }
+    .date {
+        right: 4.5px;
+        top: 25px;
+    }
+    .re_content {
+        margin: 21.5px 0 0 25px;
+    }
+    
+    /*문의내역 없음 영역*/
+    .inquiry {
+        border-bottom: 2.5px solid #2d2d7a;
+    }
+    .chk_img {
+        width: 18.5px;
+        height: 14px;
+    }
+    .none_txt {
+        font-size: 15px;
+        margin-top: 15px;
+    }
+    .write_icon {
+        width: 19px;
+        height: 21px;
+        margin-right: 2.5px;
+    }
+    .btn_write {
+        height: 80px;
+        font-size: 16px;
+        line-height: 80px;
+    }
+}

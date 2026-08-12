@@ -1,0 +1,39 @@
+/*수정 영역*/
+.tab_menu.order {
+    border-bottom: 3px solid #2d2d7a;
+}
+.highlighter {
+    display: inline-block;
+    width: 70px; /*90*/
+    height: 30px; /*36*/
+    line-height: 27px; /*33*/
+    text-align: center;
+    border-radius: 18px;
+    font-size: 18px; /*25*/
+    color: #222225;
+    font-weight: 500;
+    margin-top: 10px;
+    
+}
+
+/*-------------------------*/
+.btn_second {
+    margin-left: 60px;
+}
+
+@media screen and (max-width:460px) {
+    .tab_menu.order {
+        border-bottom: 2.5px solid #2d2d7a;
+    }
+    .btn_second {
+        margin-left: 30px;
+    }
+    .highlighter {
+        width: 45px;
+        height: 18px;
+        line-height: 16px;
+        border-radius: 9px;
+        font-size: 12.5px;
+        margin-top: 5px;
+    }
+}

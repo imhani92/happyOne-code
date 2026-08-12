@@ -1,0 +1,143 @@
+/*수정 영역*/
+/*반응형 수정은 반응형 영역에 '추가' 또는 '수정'으로 표시했습니다.*/
+.direct_wrap {
+    width: 90%;
+    position: absolute;
+    left: 50%;
+    top: 170px; /*221*/
+    transform: translateX(-50%);
+    text-align: center;
+}
+.direct_icon {
+    background: url(../images/icon_coinhand.png) no-repeat 50% / cover;
+    width: 72px; /*102*/
+    height: 78px; /*110.5*/
+    margin: 0 auto;
+}
+.direct_txt {
+    font-size: 20px; /*30*/
+    font-weight: 500;
+    color: #505050;
+    margin-top: 20px; /*40*/
+}
+.direct_input_box {
+    position: relative;
+    height: 60px; /*78.5*/
+    margin-top: 60px;
+    z-index: 2;
+}
+.direct_input {
+    width: 80%; /*100*/
+    height: 100%; /*78.5*/
+    border: 2px solid #e0e0e0;
+    border-radius: 39px;
+    padding: 0 61px;
+    box-sizing: border-box;
+    font-size: 22px; /*34*/
+    font-weight: bold;
+    color: #1e1c2e;
+}
+.btn_cancel {
+    position: absolute;
+    right: 100px; /*40*/
+    top: 50%;
+    transform: translateY(-50%);
+    background: url(../images/btn_cancel.png) no-repeat 50% / cover;
+    width: 26px; /*36*/
+    height: 26px; /*36*/
+}
+.slide_wrap {
+    border-radius: 39px;
+    height: 500px;
+    overflow: hidden;
+    overflow-y: auto;
+    border: 2px solid #e0e0e0;
+    position: relative;
+    top: -59px; /*78.5*/
+    z-index: 1;
+    background: #fafafa;
+    padding: 100px 56.5px 50px; /*131px 56.5px 50px*/
+    box-sizing: border-box;
+    display: none;
+    width: 80%; /*추가*/
+    margin: 0 auto; /*추가*/
+}
+.direct_list {
+    display: flex;
+    justify-content: space-between;
+    color: #1e1c2e;
+    font-size: 20px; /*31*/
+    font-weight: 500;
+    height: 55px;
+}
+.direct_list ~ .direct_list {
+    margin-top: 10px; /*34*/
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/*-------------------------*/
+/*직접선택 영역*/
+.direct_input:focus {
+    outline: none;
+}
+.direct_slide {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+@media screen and (max-width:460px) {    
+    /*직접선택 영역*/
+    .direct_wrap {
+        top: 110px;
+    }
+    .direct_icon {
+        width: 51px;
+        height: 55px;
+    }
+    .direct_txt {
+        font-size: 15px;
+        margin-top: 20px;
+    }
+    .direct_input_box {
+        height: 39px;
+        margin-top: 30px;
+    }
+    .direct_input {
+        width: 100%; /*추가*/
+        height: 39px;
+        border: 1px solid #e0e0e0;
+        border-radius: 19.5px;
+        padding: 0 30.5px;
+        font-size: 17px;
+    }
+    .btn_cancel {
+        right: 20px;
+        width: 18px;
+        height: 18px;
+    }
+    .slide_wrap {
+        width: 100%; /*추가*/
+        border-radius: 19.5px;
+        height: 250px;
+        border: 1px solid #e0e0e0;
+        top: -39px;
+        padding: 65.5px 28px 25px;
+    }
+    .direct_list {
+        font-size: 15.5px;
+        height: 27.5px;
+    }
+    .direct_list ~ .direct_list {
+        margin-top: 17px;
+    }
+}

@@ -1,0 +1,684 @@
+/*수정 영역*/
+/*반응형 수정은 반응형 영역에 '추가' 또는 '수정'으로 표시했습니다.*/
+/* utilize_history.html 영역 */
+/*삭제*/ /*.logo_contaniner {
+    font-size: 40px;
+    color: #222225;
+    line-height: 115px;
+    text-align: center;
+}*/
+.utilize_wrap {
+    background: #f2f2f2;
+    margin-top: 70px; /*115*/
+    padding: 32.5px 0; /*52.5*/
+}
+/*삭제*/ /*.icon_inquiry {
+    position: absolute;
+    right: 42px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: url(../images/icon_info.png) no-repeat 50% / cover;
+    width: 45px;
+    height: 45px;
+}*/
+.top_info {
+    background: #fff;
+    width: 90%;
+    border-radius: 41px;
+    margin: 0 auto;
+    padding: 37px 70px; /*57px 90px*/
+    box-sizing: border-box;
+    box-shadow: 0px 3px 62px 0px rgba(0, 0, 0, 0.08);
+}
+.icon_user {
+    display: inline-block;
+    background: url(../images/icon_user.png) no-repeat 50% / cover;
+    width: 23px; /*40*/
+    height: 23px; /*40*/
+    position: relative;
+    top: 4px; /*7*/
+}
+.nickname {
+    font-size: 20px; /*30*/
+    font-weight: bold;
+    color: #222225;
+    margin-left: 5px; /*15*/
+}
+.now, .maximum {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px; /*30*/
+    color: #222225;
+    font-weight: 500;
+}
+.now {
+    margin-top: 20px; /*36*/
+}
+.maximum {
+    margin-top: 10px; /*20*/
+}
+.now_num {
+    font-style: normal;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    font-size: 24px; /*40*/
+}
+
+/*탭메뉴 영역*/
+.tab_com2.on {
+    color: #2d2d7a;
+    border-bottom: 3px solid #2d2d7a;
+}
+.tab_menu {
+    width: 100%;
+    height: 80px; /*148*/
+    border-bottom: 2.5px solid #e0e0e0;
+    background: #fff;
+    display: flex;
+}
+.tab_com {
+    display: block;
+    width: 50%;
+    text-align: center;
+    line-height: 80px; /*144*/
+    font-weight: bold;
+    font-size: 20px; /*30*/
+}
+
+/*이용권-구매내역 영역*/
+.calendar_wrap {
+    background: #fafafa;
+    border-bottom: 2px solid #e0e0e0;
+    height: 67px; /*87*/
+    font-size: 18px; /*25*/
+    color: #222225; 
+    line-height: 67px; /*87*/
+    text-align: right;
+    font-weight: 500;
+}
+/*추가*/ .line {
+    display: inline-block;
+    width: 2px;
+    height: 16px; /*18*/
+    background: #222225;
+    margin: 0 25px; /*35*/
+}
+.icon_calendar {
+    display: inline-block;
+    background: url(../images/icon_calendar.png) no-repeat 50% / cover;
+    width: 21px; /*31*/
+    height: 21px; /*31*/
+    vertical-align: middle;
+    margin: 0 54px 0 12px; /*0 74.5px 0 21.5px*/
+}
+
+.utilize_list_wrap {
+    margin-top: 474px; /*772*/
+}
+.utilize_list {
+    padding: 29px 54px; /*49px 74px*/
+    box-sizing: border-box;
+    border-bottom: 2px solid #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+}
+.charge_name {
+    font-size: 20px; /*30*/
+    font-weight: bold;
+    color: #2d2d7a;
+}
+.charge_date {
+    font-size: 18px; /*24*/
+    font-weight: 500;
+    color: #7e7e7e;
+    margin-top: 14px;
+}
+.small_txt {
+    color: #505050;
+    font-size: 18px; /*24*/
+    font-weight: 500;
+}
+.charge_num {
+    color: #2d2d7a;
+    font-size: 18px; /*24*/
+    font-weight: 500;
+    margin-top: 4px; /*11*/
+}
+.bold_txt {
+    font-weight: bold;
+    font-size: 25px; /*40*/
+}
+
+/*조회기간 클릭시*/
+.period_wrap {
+    position: fixed;
+    left: 0;
+    bottom: -100%;
+    width: 100%;
+    background: #fff;
+    border-radius: 55px 55px 0 0;
+    padding: 85px 130.5px 73px; /*144px 73.5px 223px*/
+    box-sizing: border-box;
+    z-index: 50;
+    transition: .3s;
+}
+.period_close {
+    position: absolute;
+    right: 54px; /*79*/
+    top: 40px; /*63.5*/
+    background: url(../images/main_menu_close.png) no-repeat 50% / cover;
+    width: 27px; /*47*/
+    height: 27px; /*47*/
+}
+.period_title {
+    font-size: 20px; /*34*/
+    font-weight: bold;
+    color: #2b2b2b;
+}
+.btn_wrap {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px; /*38*/
+}
+.month {
+    width: 31%;
+    height: 59px; /*69*/
+    background: #f2f2f2;
+    color: #999999;
+    font-size: 18px; /*27*/
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+}
+.month.on {
+    border: 2px solid #2d2d7a; /*3px*/
+    background: #fff;
+    color: #2d2d7a;
+}
+.date_wrap {
+    margin-top: 30px; /*60*/
+    display: flex;
+    justify-content: space-between;
+}
+.c_date {
+    border: 2px solid #cbcbcb; /*3px*/
+    border-radius: 10px;
+    width: 45%;
+    height: 65px;
+    padding: 0 25px; /*36.5*/
+    box-sizing: border-box;
+    font-size: 17px; /*27*/
+    font-weight: bold;
+    color: #999999;
+    background: #fff;
+}
+.middle_line {
+    width: 7px;
+    height: 2px;
+    background: #999999;
+    position: relative;
+    top: 34px;
+}
+.btn_chk {
+    border: none;
+    background: #242042;
+    border-radius: 52px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 20px; /*30*/
+    width: 100%;
+    height: 70px; /*104*/
+    margin-top: 50px; /*113*/
+}
+
+/* utilize.html 영역 */
+.charge_wrap {
+    margin-top: 405px;
+}
+.tab_com1.on {
+    color: #2d2d7a;
+    border-bottom: 3px solid #2d2d7a;
+}
+.charge_list {
+    padding: 37.5px 57px; /*57.5px 67px*/
+    border-bottom: 2px solid #e0e0e0;
+    display: flex;
+    position: relative;
+}
+.num_icon1, .num_icon2, .num_icon3 {
+    display: block;
+    width: 43px; /*73*/
+    height: 43px; /*73*/
+    margin: 0 auto;
+}
+.charge_txt {
+    font-size: 18px; /*25*/
+    font-weight: bold;
+    color: #2d2d7a;
+    margin-top: 10px; /*15*/
+}
+.charge_info {
+    color: #505050;
+    font-size: 18px; /*24*/
+    font-weight: 500;
+    line-height: 28px; /*40*/
+    margin-left: 80px; /*56.5px*/
+}
+.btn_charge {
+    width: 100px; /*140*/
+    height: 50px; /*60*/
+    border-radius: 30px;
+    border: 3px solid #2d2d7a;
+    background: #fff;
+    color: #2d2d7a;
+    font-size: 18px; /*25*/
+    font-weight: bold;
+    position: absolute;
+    top: 50%;
+    right: 74.5px;
+    transform: translateY(-50%);
+}
+.icon_chk {
+    display: inline-block;
+    background: url(../images/icon_chk_black.png) no-repeat 50% / cover;
+    width: 19px; /*27*/
+    height: 15px; /*21*/
+}
+.notifi_title {
+    font-size: 20px; /*26*/
+    font-weight: bold;
+    margin-left: 9px; /*18*/
+}
+.notification {
+    padding: 69px 57px 90px; /*89px 67px 110px*/
+    font-size: 18px; /*24*/
+    color: #505050;
+    line-height: 33px; /*45*/
+}
+
+/*충전버튼 클릭시 모달영역*/
+.charge_close {
+    position: absolute;
+    right: 32px; /*52*/
+    top: 31px; /*51*/
+    background: url(../images/btn_close.png) no-repeat 50% / cover;
+    width: 27px; /*47*/
+    height: 27px; /*47*/
+}
+.charge_modal {
+    position: fixed;
+    width: 50%; /*90*/
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    border-radius: 55px;
+    z-index: 11;
+    padding: 70px 33.5px; /*100px 63.5px*/
+    box-sizing: border-box;
+    display: none;
+}
+.charge_logo {
+    background: url(../images/login_logo.png) no-repeat 50% / cover;
+    width: 60px; /*120*/
+    height: 60px; /*120*/
+    margin: 0 auto;
+}
+.modal_title {
+    font-size: 24px; /*40*/
+    font-weight: bold;
+    color: #2b2b2b;
+    text-align: center;
+    margin-top: 10px; /*20*/
+}
+.modal_txt {
+    font-size: 18px; /*30*/
+    font-weight: 500;
+    line-height: 31px; /*50*/
+    text-align: center;
+    margin-top: 34px; /*54*/
+}
+.btn_confirm {
+    width: 90%; /*100*/
+    height: 60px; /*104.5*/
+    background: #242042;
+    border-radius: 52px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 20px; /*30*/
+    border: none;
+    /*margin-top: 50px;*/ /*삭제*/
+    margin: 30px auto 0; /*추가*/
+    display: block; /*추가*/
+}
+
+
+
+
+
+
+
+
+
+
+
+/*---------------------------------*/
+
+.fixed {
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 2;
+}
+.now_box {
+    color: #2d2d7a;
+}
+.num_icon1 {
+    background: url(../images/10.png) no-repeat 50% / cover;
+}
+.num_icon2 {
+    background: url(../images/20.png) no-repeat 50% / cover;
+}
+.num_icon3 {
+    background: url(../images/30.png) no-repeat 50% / cover;
+}
+/*이용권 충전영역*/
+
+
+.charge_modal.show {
+    display: block;
+}
+.modal_color {
+    color: #2d2d7a;
+    font-weight: bold;
+}
+.charge_black {
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(43,43,43,.80);
+    z-index: 10;
+    display: none;
+}
+.charge_black.show {
+    display: block;
+}
+
+
+.utilize_line {
+    width: 2px;
+    height: 18px;
+    background: #222225;
+    display: inline-block;
+    margin: 0 30px;
+}
+.list_right {
+    text-align: right;
+}
+
+
+
+.period_wrap.show {
+    bottom: 0;
+}
+
+/*이용권-구매내역 내역이 없을경우*/
+.history_none {
+    position: fixed;
+    top: 872px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: none;
+}
+.chk {
+    background: url(../images/icon_chk_black.png) no-repeat 50% / cover;
+    width: 37px;
+    height: 28.5px;
+    margin: 0 auto;
+}
+.none_txt {
+    font-size: 30px;
+    font-weight: 500;
+    color: #222225;
+    text-align: center;
+    margin-top: 30px;
+}
+
+@media screen and (max-width:460px) {
+    .logo_contaniner {
+        font-size: 20px;
+        line-height: 57.5px;
+    }
+    .icon_inquiry {
+        right: 21px;
+        width: 22.5px;
+        height: 22.5px;
+    }
+    .utilize_wrap {
+        margin-top: 57.5px;
+        padding: 26px 0;
+    }
+    .top_info {
+        border-radius: 20.5px;
+        padding: 28.5px 45px;
+    }
+    .icon_user {
+        width: 20px;
+        height: 20px;
+        top: 3.5px;
+    }
+    .nickname {
+        font-size: 15px;
+        margin-left: 7.5px;
+    }
+    .now, .maximum {
+        font-size: 15px;
+    }
+    .now {
+        margin-top: 18px;
+    }
+    .maximum {
+        margin-top: 10px;
+    }
+    .now_num {
+        font-size: 20px;
+    }
+    .tab_menu {
+        height: 74.5px;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    .tab_com {
+        line-height: 72px;
+        font-size: 15px;
+    }
+    .tab_com.on {
+        border-bottom: 2.5px solid #2d2d7a;
+    }
+    .charge_wrap {
+        margin-top: 342px;
+    }
+    .charge_list {
+        padding: 28.5px 33.5px;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    .num_icon1, .num_icon2, .num_icon3 {
+        width: 36.5px;
+        height: 36.5px;
+    }
+    .charge_txt {
+        font-size: 12.5px;
+        margin-top: 7.5px;
+    }
+    .charge_info {
+        font-size: 12px;
+        line-height: 20px;
+        margin-left: 28px;
+    }
+    .btn_charge {
+        width: 70px;
+        height: 30px;
+        border-radius: 15px;
+        border: 1.5px solid #2d2d7a;
+        font-size: 12.5px;
+        right: 37px;
+    }
+    .notification {
+        padding: 44.5px 33.5px 55px;
+        font-size: 12px;
+        line-height: 22.5px;
+    }
+    .icon_chk {
+        width: 13.5px;
+        height: 10.5px;
+    }
+    .notifi_title {
+        font-size: 13px;
+        margin-left: 9px;
+    }
+    
+    /*충전버튼 클릭시 모달영역*/
+    .charge_modal {
+        width: 90%; /*추가*/
+        border-radius: 27.5px;
+        padding: 50px 31.5px;
+    }
+    .charge_close {
+        right: 26px;
+        top: 25.5px;
+        width: 23.5px;
+        height: 23.5px;
+    }
+    .charge_logo {
+        width: 60px;
+        height: 60px;
+    }
+    .modal_title {
+        font-size: 20px;
+        margin-top: 10px;
+    }
+    .modal_txt {
+        font-size: 15px;
+        line-height: 25px;
+        margin-top: 27px;
+    }
+    .btn_confirm {
+        height: 52px;
+        border-radius: 26px;
+        font-size: 15px;
+        margin-top: 25px;
+    }
+    
+    /*이용권-구매내역 영역*/
+    .tab_com2.on {
+        border-bottom: 2.5px solid #2d2d7a;
+    }
+    .calendar_wrap {
+        border-bottom: 1px solid #e0e0e0;
+        height: 43.5px;
+        font-size: 12.5px;
+        line-height: 43.5px;
+    }
+    .utilize_line {
+        width: 1px;
+        height: 9px;
+        margin: 0 15px;
+    }
+    .icon_calendar {
+        width: 15.5px;
+        height: 15.5px;
+        margin: 0 37px 0 10.5px;
+    }
+    .utilize_list_wrap {
+        margin-top: 386px;
+    }
+    .utilize_list {
+        padding: 24.5px 37px;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    .charge_name {
+        font-size: 15px;
+    }
+    .charge_date {
+        font-size: 12px;
+        margin-top: 10.5px;
+    }
+    .small_txt {
+        font-size: 12px;
+    }
+    .charge_num {
+        font-size: 12px;
+        margin-top: 5.5px;
+    }
+    .bold_txt {
+        font-size: 20px;
+    }
+    
+    /*조회기간 클릭시*/
+    .period_wrap {
+        border-radius: 27.5px 27.5px 0 0;
+        padding: 72px 36.5px 111px;
+    }
+    .period_close {
+        right: 39.5px;
+        top: 31.5px;
+        width: 23.5px;
+        height: 23.5px;
+    }
+    .period_title {
+        font-size: 17px;
+    }
+    .btn_wrap {
+        margin-top: 19px;
+    }
+    .month {
+        height: 34.5px;
+        font-size: 13.5px;
+        border-radius: 5px;
+    }
+    .month.on {
+        border: 1.5px solid #2d2d7a;
+    }
+    .date_wrap {
+        margin-top: 30px;
+    }
+    .c_date {
+        border: 1.5px solid #cbcbcb;
+        border-radius: 5px;
+        height: 47.5px;
+        padding: 0 18px;
+        font-size: 10px;
+    }
+    .middle_line {
+        width: 3.5px;
+        height: 2px;
+        top: 25px;
+    }
+    .btn_chk {
+        border-radius: 26px;
+        font-size: 15px;
+        height: 52px;
+        margin-top: 56.5px;
+    }
+
+    /*이용권-구매내역 내역이 없을경우*/
+    .history_none {
+        top: 486px;
+    }
+    .chk {
+        width: 18.5px;
+        height: 14px;
+    }
+    .none_txt {
+        font-size: 15px;
+        margin-top: 15px;
+    }
+    
+    /*추가*/ .line {
+        width: 1px;
+        height: 8px;
+        margin: 0 12px;
+    }
+}

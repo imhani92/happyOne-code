@@ -1,0 +1,208 @@
+/*수정 영역*/
+/*반응형 수정은 반응형 구간에 '추가' 라고 표시해 놓음!!!!!!!*/
+.login_logo {
+    background: url(../images/login_logo.png) no-repeat 50% / cover;
+    width: 70px; /*120*/
+    height: 70px; /*120*/
+    margin: 0 auto;
+}
+.login_title {
+    font-size: 24px; /*40*/
+    color: #222225;
+    font-weight: bold;
+    /*line-height: 45px;*/ /*삭제*/
+    letter-spacing: -0.030em;
+    margin-top: 10px; /*25*/
+    text-align: center;
+}
+.login_input_wrap {
+    margin: 60px auto 0; /*80px auto 0*/
+    width: 70%;
+}
+.border1 {
+    display: block;
+    border-bottom: 3px solid #242043;
+    width: 90%; /*100%*/
+    position: relative;
+    left: 50%; /*추가*/
+    transform: translateX(-50%); /*추가*/
+}
+.border1:after {
+    content: '';
+    position: absolute;
+    right: 25px;
+    top: 60%; /*50%*/
+    transform: translateY(-50%);
+    background: url(../images/btn_cancel.png) no-repeat 50% / cover;
+    width: 26px; /*36*/
+    height: 26px; /*36*/
+    cursor: pointer;
+}
+.email, .password {
+    border: none;
+    background: none;
+    width: 135px; /*153*/
+    padding-left: 25px;
+    box-sizing: border-box;
+    height: 67px; /*87.5*/
+    font-size: 20px; /*30*/
+    color: #333;
+    text-align: left;
+}
+.password {
+    margin-top: 35px; /*55*/
+}
+.email::placeholder, .password::placeholder {
+    font-size: 20px; /*30*/
+    font-weight: bold;
+    column-rule: #515151
+}
+.txt_wrap {
+    padding: 30px 26px 0; /*52px 24px 0;*/
+    font-size: 18px; /*30*/
+    font-weight: 500;
+    color: #242043;
+    width: 56%; /*65*/
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+.save {
+    margin-left: -5px; /*20*/
+}
+.chk_box {
+    display: none;
+}
+.chk_box2 {
+    display: inline-block;
+    width: 20px; /*34*/
+    height: 20px; /*34*/
+    border-radius: 5px;
+    border: 2px solid #242043; /*3px*/
+    vertical-align: bottom;
+    position: relative;
+}
+.chk_box:checked ~ .chk_box2:before {
+    content: '';
+    position: absolute;
+    background: url(../images/icon_chk.png) no-repeat 50% / cover;
+    width: 24px; /*37*/
+    height: 15px; /*28.5*/  
+    left: 4px; /*6*/
+    top: 0px; /*-2*/
+}
+.go {
+    display: block;
+    width: 65%; /*80*/
+    height: 70px; /*105*/
+    border-radius: 52px;
+    text-align: center;
+    text-align: center;
+    line-height: 70px; /*105*/
+    font-size: 20px; /*30*/
+    font-weight: bold;
+    margin: 0 auto;
+}
+.go_login {
+    color: #fff;
+    background: #242043;
+    margin: 60px auto 15px; /*70px auto 25px*/
+}
+
+
+
+
+/*-------------------------*/
+.login_wrap {
+    width: 100%;
+    margin: 200px 0;
+}
+.border2:after {
+    top: 70%;
+}
+.email:focus, .password:focus {
+    outline: none;
+}
+.email_txt, .password_txt {
+    width: 50%;
+    position: relative;
+}
+.go_join {
+    color: #242043;
+    background: #40e9e2;
+}
+
+
+
+@media screen and (max-width:460px) {
+    .login_wrap {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        margin: 0;
+    }
+    .login_logo {
+        width: 60px;
+        height: 60px;
+    }
+    .login_title {
+        font-size: 20px;
+        line-height: 22.5px;
+        margin-top: 12.5px;
+    }
+    .login_input_wrap {
+        margin: 50px auto 0;
+    }
+    .border1 {
+        border-bottom: 1.5px solid #242043;
+        width: 100% /*추가*/
+    }
+    .border1:after {
+        right: 12.5px;
+        width: 18px;
+        height: 18px;
+    }
+    .email, .password {
+        width: 76.5px;
+        padding-left: 12.5px;
+        height: 43.5px;
+        font-size: 15px;
+    }
+    .password {
+        margin-top: 27.5px;
+    }
+    .email::placeholder, .password::placeholder {
+        font-size: 15px;
+    }
+    .email_txt, .password_txt {
+        width: 55%;
+        position: relative;
+    }
+    .txt_wrap {
+        padding: 26px 12px 0;
+        font-size: 15px;
+    }
+    .chk_box2 {
+        width: 17px;
+        height: 17px;
+        border-radius: 2.5px;
+        border: 1.5px solid #242043;
+    }
+    .chk_box:checked ~ .chk_box2:before {
+        width: 18.5px;
+        height: 14px;
+        left: 3px;
+        top: -1epx;
+    }
+    .go {
+        height: 52.5px;
+        border-radius: 26px;
+        line-height: 52.5px;
+        font-size: 15px;
+        width: 80%; /*추가*/
+    }
+    .go_login {
+        margin: 35px auto 12.5px;
+    }
+}

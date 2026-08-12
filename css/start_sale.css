@@ -1,0 +1,190 @@
+/*수정 영역*/
+/*반응형 수정은 반응형 영역에 '추가' 또는 '수정'으로 표시했습니다.*/
+.sale_wrap1 {
+    /*margin-top: 120px;*/ /*삭제*/
+    margin: 120px auto 0; /*167.5*/ /*추가*/
+    width: 85%;
+}
+.top_title {
+    width: 90%; 
+    height: 60px; /*80*/
+    margin: 0 auto;
+    border-radius: 40px;
+    background: linear-gradient(135deg, #2d2d7a 46%,#1fbbbf 100%);
+    text-align: center;
+    color: #fff;
+    font-size: 20px; /*30*/
+    font-weight: 500;
+    line-height: 60px; /*80*/
+}
+.method_wrap {
+    width: 90%; /*85*/
+    margin: 38.5px auto 0;
+    display: flex;
+    justify-content: space-between;
+}
+.method_box {
+    width: 48%;
+    height: 260px; /*295.5*/
+    border-radius: 41.5px;
+    background: #fafafa;
+    position: relative;
+}
+.method_box1 > .method_chk,
+.method_box2 > .method_chk {
+    display: inline-block;
+    width: 26px; /*40*/
+    height: 26px; /*40*/
+    position: absolute;
+    right: 21.5px;
+    top: 24.5px;
+}
+.method_box1 > .main_icon {
+    background: url(../images/icon_event.png) no-repeat 50% / cover;
+    width: 90px; /*134.5*/
+    height: 66px; /*97.5*/
+}
+.method_box2 > .main_icon {
+    background: url(../images/icon_event2.png) no-repeat 50% / cover;
+    width: 77px; /*102*/
+    height: 83px; /*110.5*/
+}
+.method_txt {
+    font-size: 20px; /*30*/
+    font-weight: bold;
+    color: #505050;
+    text-align: center;
+    position: absolute;
+    bottom: 58px; /*41*/
+    right: 50%;
+    transform: translateX(50%);
+}
+.txt_wrap {
+    width: 85%;
+    margin: 48px auto 0; /*68px auto 0*/
+    color: #505050;
+}
+.icon_chk {
+    display: inline-block;
+    background: url(../images/icon_chk_black.png) no-repeat 50% / cover;
+    width: 17px; /*27*/
+    height: 11px; /*21*/
+}
+.txt_title {
+    font-size: 18px; /*26*/
+    font-weight: bold;
+    margin-left: 10px; /*18*/
+}
+.txt_sub {
+    font-size: 18px; /*24*/
+    line-height: 25px; /*45*/
+    letter-spacing: -0.040em;
+    margin-top: 10px; /*16*/
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/*-------------------------*/
+.method_wrap {
+    width: 85%;
+    margin: 38.5px auto 0;
+    display: flex;
+    justify-content: space-between;
+}
+.method_box1 > .method_chk {
+    background: url(../images/icon_check_circle_gray.png) no-repeat 50% / cover;
+}
+.method_box1 > .main_icon,
+.method_box2 > .main_icon {
+    position: absolute;
+    left: 50%;
+    top: 40%;
+    transform: translate(-50%, -50%);
+}
+.method_box1.on,
+.method_box2.on {
+    background: #ebfafa;
+}
+.method_box1.on > .method_chk {
+    background: url(../images/icon_check_circle.png) no-repeat 50% / cover;
+}
+.method_box1.on > .main_icon {
+    background: url(../images/icon_event_blue.png) no-repeat 50% / cover;
+}
+.method_box1.on > .method_txt,
+.method_box2.on > .method_txt {
+    color: #2d2d7a;
+}
+.method_box2 > .method_chk {
+    background: url(../images/icon_check_circle_gray.png) no-repeat 50% / cover;
+}
+.method_box2.on > .method_chk {
+    background: url(../images/icon_check_circle.png) no-repeat 50% / cover;
+}
+.method_box2.on > .main_icon {
+    background: url(../images/icon_event2_blue.png) no-repeat 50% / cover;
+}
+
+@media screen and (max-width:460px) {
+    .sale_wrap1 {
+        margin-top: 83.5px;
+        width: 100%; /*추가*/
+    }
+    .top_title {
+        height: 40px;
+        border-radius: 20px;
+        font-size: 15px;
+        line-height: 40px;
+    }
+    .method_wrap {
+        margin: 19px auto 0;
+    }
+    .method_box {
+        height: 147.5px;
+        border-radius: 20.5px;
+    }
+    .method_box1 > .method_chk,
+    .method_box2 > .method_chk {
+        width: 20px;
+        height: 20px;
+        right: 10.5px;
+        top: 12px;
+    }
+    .method_box1 > .main_icon {
+        width: 67px;
+        height: 48.5px;
+    }
+    .method_txt {
+        font-size: 15px;
+        bottom: 20.5px;
+    }
+    .method_box2 > .main_icon {
+        width: 51px;
+        height: 55px;
+    }
+    .txt_wrap {
+        margin: 34px auto 0;
+    }
+    .icon_chk {
+        width: 13.5px;
+        height: 10.5px;
+    }
+    .txt_title {
+        font-size: 13px;
+        margin-left: 9px;
+    }
+    .txt_sub {
+        font-size: 11px;
+        line-height: 22.5px;
+        margin-top: 8px;
+    }
+}

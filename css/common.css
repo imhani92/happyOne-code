@@ -1,0 +1,847 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Roboto:wght@700&display=swap');
+@import url('https://cdn.rawgit.com/moonspam/NanumSquare/master/nanumsquare.css');
+
+/*수정영역 (수정한 부분만 위로 옮겼습니다. 해당 부분만 바꿔주시면 됩니다.)*/
+
+
+.header {
+    height: 70px; /*115px*/
+    background: #fff;
+    box-shadow: 0px 3px 31px 0px rgba(0, 0, 0, 0.04);
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 10;
+}
+.btn_alarm {
+    display: inline-block;
+    position: absolute;
+    right: 41.5px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: url(../images/icon_alarm.png) no-repeat 50% / cover;
+    width: 32px; /*52*/
+    height: 32px; /*52*/
+}
+.bottom_menu_wrap {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background: #fff;
+    border-radius: 50px 50px 0 0; /*61px 61px 0 0*/
+    box-shadow: 0px 3px 31px 0px rgba(0, 0, 0, 0.3); /*62px -> 31px*/
+    padding: 30px 160px 45px;/*43.5px 66px 87.5px*/
+    box-sizing: border-box;
+    z-index: 20;
+}
+.icon_wrap {
+    height: 70px; /*135px*/
+}
+.icon_home {
+    background: url(../images/icon_home.png) no-repeat 50% / cover;
+    width: 30px; /*55.5px*/
+    height: 30px; /*48px*/
+}
+.icon_trading {
+    background: url(../images/icon_start-trading.png) no-repeat 50% / cover;
+    width: 80px; /*135px*/
+    height: 80px; /*135px*/
+}
+.icon_my {
+    background: url(../images/icon_my.png) no-repeat 50% / cover;
+    width: 30px; /*53.5px*/
+    height: 30px; /*53.5px*/
+}
+.menu_txt {
+    font-size: 20px; /*28px*/
+    color: #222225;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/*메뉴영역*/
+.menu_header {
+    width: 100%;
+    height: 70px; /*115*/
+    line-height: 70px; /*115*/
+    position: absolute;
+    left: 0;
+    right: 0;
+    box-shadow: 0px 3px 62px 0px rgba(0, 0, 0, 0.08);
+    background: #fff; /*추가*/
+}
+.menu_title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #222225;
+    text-align: center;
+    /*background: #fff;*/ /*삭제*/
+}
+.btn_close {
+    position: absolute;
+    right: 42.5px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: url(../images/main_menu_close.png) no-repeat 50% / cover;
+    width: 28.5px; /*48.5*/
+    height: 28.5px; /*48.5*/
+}
+.top_btn {
+    background: #fcfcfc;
+    width: 100%;
+    height: 190px; /*222*/
+    border-bottom: 2px solid #eaeaea;
+    text-align: center;
+    line-height: 190px; /*222*/
+    margin-top: 70px; /*115*/
+}
+.login, .join {
+    display: inline-block;
+    width: 250px; /*300*/
+    height: 60px; /*81*/
+    line-height: 60px; /*81*/
+    text-align: center;
+    border-radius: 40px;
+    box-shadow: 0px 0px 11px 0px rgba(0, 0, 0, 0.08);
+    font-size: 20px;
+    font-weight: bold;
+    color: #505050;
+}
+.join {
+    margin-left: 60px;
+}
+.my_page, .happyone {
+    padding: 55.5px 23px;
+    font-size: 20px; /*27*/
+    font-weight: bold;
+    color: #505050;
+}
+.my_icon {
+    background: url(../images/icon_user.png) no-repeat 50% / cover;
+    width: 35px; /*52*/
+    height: 35px; /*52*/
+}
+.happy_icon {
+    background: url(../images/icon_happyone.png) no-repeat 50% / cover;
+    width: 34.5px; /*54.5px*/
+    height: 36px; /*56*/
+}
+.my_menu, .happy_menu {
+    margin-top: 36px;
+}
+.li_com ~ .li_com {
+    margin-top: 23px; /*43*/
+}
+.my_title, .happy_title {
+    color: #2e2d7b;
+    margin-left: 10px;
+}
+.footer_logo {
+    margin: 0 auto;
+    background: url(../images/logo.png) no-repeat 50% / cover;
+    width: 221px; /*281*/
+    height: 51px; /*65*/
+}
+.email {
+    font-size: 20px; /*25*/
+    color: #505050;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 30px; /*40*/
+}
+.terms {
+    font-size: 18px; /*27*/
+    font-weight: bold;
+    text-align: center;
+    margin-top: 60px; /*79.5*/
+}
+.terms_com > .terms_arrow {
+    display: inline-block;
+    background: url(../images/terms_arrow.png) no-repeat 50% / cover;
+    width: 16px; /*19*/
+    height: 8px; /*12*/
+    margin-left: 7px;
+    vertical-align: middle;
+}
+.menu_footer {
+    /*margin: 144px 0 0;*/ /*삭제*/
+    padding: 150px 0 150px; /*92*/
+}
+
+/*알람모달영역*/
+.alarm_modal {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 22;
+    border-radius: 50px;
+    background: #fff;
+    width: 70%; /*90%*/
+    height: 70%; /*1000px*/
+    z-index: 50;
+    overflow: hidden;
+    display: none;
+}
+.alarm_title {
+    font-size: 24px; /*40*/
+    font-weight: bold;
+    color: #2d2d7a;
+    text-align: center;
+    margin-top: 81px;
+}
+.alarm_close {
+    position: absolute;
+    right: 51.5px;
+    top: 46px;
+    background: url(../images/btn_close.png) no-repeat 50% / cover;
+    width: 27px; /*47*/
+    height: 27px; /*47*/
+}
+.alarm_txt {
+    text-align: center;
+    font-size: 18px; /*28*/
+    color: #2b2b2b;
+    font-weight: 500;
+    line-height: 30px;
+    letter-spacing: -0.040em;
+    margin-top: 20px; /*26*/
+    margin-left: 8px; /*추가*/
+    position: relative;
+}
+.alarm_time {
+    text-align: right;
+    font-size: 18px; /*24*/
+    color: #7e7e7e;
+}
+.alarm_com {
+    padding: 35px 45px 35px 45px; /*52.5px 51px 94px 59.5px;*/
+    border-top: 2px solid #e0e0e0;
+    border-bottom: 2px solid #e0e0e0;
+}
+/*삭제 (두개가 있습니다..)*/ /*.alarm_txt {
+    font-size: 28px;
+    color: #2b2b2b;
+    margin-left: 11px;
+}*/
+.icon_alarm {
+    display: inline-block;
+    background: url(../images/icon_alarm_gray.png) no-repeat 50% / cover;
+    width: 24px; /*36*/
+    height: 21px; /*33*/
+    margin-bottom: 10px;
+    position: relative;
+    top: 14px;
+}
+.logo_contaniner2 {
+    font-size: 24px; /*40*/
+    color: #222225;
+    line-height: 70px; /*115*/
+    text-align: center;
+}
+.icon_inquiry {
+    position: absolute;
+    right: 42px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: url(../images/icon_info.png) no-repeat 50% / cover;
+    width: 35px;
+    height: 35px;
+}
+/*삭제-하나가 중복*/ /*.icon_inquiry {
+    position: absolute;
+    right: 42px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: url(../images/icon_info.png) no-repeat 50% / cover;
+    width: 45px;
+    height: 45px;
+}*/
+.btn_back {
+    background: url(../images/btn_prev.png) no-repeat 50% / cover;
+    width: 36px; /*63*/
+    height: 25px; /*45*/
+    position: absolute;
+    left: 42px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/*매매시작의 하단 다음버튼*/
+.btn_next {
+    position: fixed;
+    width: 100%;
+    height: 100px; /*160*/
+    bottom: 0;
+    background: #242043;
+    color: #fff;
+    font-size: 20px; /*32*/
+    font-weight: 500; 
+    border: none;
+    z-index: 2;
+}
+.icon_next {
+    position: absolute;
+    background: url(../images/btn_arrow_right.png) no-repeat 50% / cover;
+    width: 28px; /*48*/
+    height: 28px; /*48*/
+    right: 98px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/*로딩*/
+.loading_wrap {
+    width: 300px; /*384*/
+    height: 230px; /*256*/
+    border-radius: 37px;
+    background: #fff;
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    padding: 79px 106px 0px; /*91.5px 128px 79px;*/
+    box-sizing: border-box;
+    box-shadow: 0px 2px 23px 0px rgba(0, 0, 0, 0.8);
+    z-index: 50;
+    display: none;
+}
+.circle {
+    display: inline-block;
+    width: 14px; /*24*/
+    height: 14px; /*24*/
+    border-radius: 50%;
+    background: #40e9e2;
+}
+.circle ~ .circle {
+    margin-left: 10px; /*20*/
+}
+.loading_txt {
+    font-size: 18px; /*24*/
+    font-weight: 500;
+    color: #222225;
+    text-align: center;
+    margin-top: 20px; /*30*/
+    letter-spacing: 0.040em;
+}
+
+@media screen and (max-width:460px) {
+    .alarm_modal {
+        width: 90%;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+/*-------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background: #fff;
+    font-size: 14px;
+    font-weight: normal;
+    font-style: normal;
+    overflow-x: hidden;
+}
+ol, ul, li {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: #000;
+}
+input {
+   -webkit-appearance: none;
+   -webkit-border-radius: 0;
+}
+.clear:after {
+    content: '';
+    display: block;
+    clear: both;
+}
+.highlighter {
+    display: inline;
+    background: #e1faf7;
+    width: 100%;
+    position: relative;
+    z-index: -1;
+}
+.normal {
+    font-style: normal;
+}
+.go_next {
+    color: #fff;
+    display: block;
+}
+.plus {
+    color: #c31845;
+}
+.minus {
+    color: #05b2ac;
+}
+.hidden {
+    overflow: hidden;
+}
+
+
+/*헤더영역*/
+.logo_contaniner {
+    width: 150px;
+    height: 50px;
+    margin: 0 auto;
+}
+.logo_contaniner .logo {
+    width: 100%;
+    margin-top: 14px;
+}
+.logo_contaniner_txt {
+    font-size: 40px;
+    color: #222225;
+    line-height: 115px;
+    text-align: center;
+}
+
+
+/*하단메뉴영역*/
+.bottom_menu_wrap.off {
+    display: none;
+}
+.bottom_menu {
+    display: flex;
+    justify-content: space-between;
+}
+.menu_box {
+    width: 18%;
+}
+.menu_com {
+    display: block;
+}
+.icon_home, .icon_trading, .icon_history, .icon_my {
+    display: inline-block;
+    position: relative;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+.icon_history {
+    background: url(../images/icon_history.png) no-repeat 50% / cover;
+    width: 80px;
+    height: 80px;
+}
+
+/*메인메뉴영역*/
+.main_menu {
+    position: fixed;
+    left: -100%;
+    top: 0;
+    width: 100%;
+    background: #fff;
+    z-index: 30;
+    transition: .3s;
+}
+.main_menu.show {
+    left: 0;
+}
+.menu_scroll {
+    overflow: auto;
+    height: 100vh;
+    position: relative;
+    z-index: -1;
+}
+.menu_wrap {
+    width: 90%;
+    margin: 0 auto;
+}
+.my_page, .happyone {
+    border-bottom: 1px solid #eaeaea;
+}
+.my_icon, .happy_icon{
+    display: inline-block;
+    vertical-align: middle;
+}
+.li_com {
+    position: relative;
+}
+.a_com {
+    display: inline-block;
+    width: 48%;
+    color: #505050;
+}
+.a_com2 {
+    padding-left: 83.5px;
+    box-sizing: border-box;
+}
+.line2 {
+    display: inline-block;
+    width: 2px;
+    height: 19.5px;
+    background: #b5b5b5;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+.terms_com {
+    color: #505050;
+}
+.terms_com ~ .terms_com {
+    margin-left: 80px;
+}
+
+/*알람모달 영역*/
+.alarm_modal.show {
+    display: block;
+}
+.alarm_list {
+    overflow-y: auto;
+    height: 450px;
+    margin-top: 40px;
+}
+.alarm_com ~ .alarm_com {
+    margin-top: 14px;
+}
+.alarm_black {
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background: rgba(43,43,43,.80);
+    z-index: 40;
+    display: none;
+}
+.alarm_black.show {
+    display: block;
+}
+
+
+
+
+/*로딩*/
+.loading_wrap.show {
+    display: block;
+}
+.circle_box {
+    text-align: center;
+}
+.circle1 {
+    animation: circle1 1s infinite;
+}
+.circle2 {
+    animation: circle2 1s infinite;
+}
+.circle3 {
+    animation: circle3 1s infinite;
+}
+
+@keyframes circle1 {
+    0% {
+        background: #40e9e2;
+    }
+    20% {
+        background: #2d2d7a;
+    }
+    40% {
+        background: #2d2d7a;
+    }
+    60% {
+        background: #2d2d7a;
+    }
+    80% {
+        background: #2d2d7a;
+    }
+    100% {
+        background: #2d2d7a;
+    }
+}
+@keyframes circle2 {
+    0% {
+        background: #40e9e2;
+    }
+    20% {
+        background: #40e9e2;
+    }
+    40% {
+        background: #2d2d7a;
+    }
+    60% {
+        background: #2d2d7a;
+    }
+    80% {
+        background: #2d2d7a;
+    }
+    100% {
+        background: #2d2d7a;
+    }
+}
+@keyframes circle3 {
+    0% {
+        background: #40e9e2;
+    }
+    20% {
+        background: #40e9e2;
+    }
+    40% {
+        background: #40e9e2;
+    }
+    60% {
+        background: #2d2d7a;
+    }
+    80% {
+        background: #2d2d7a;
+    }
+    100% {
+        background: #2d2d7a;
+    }
+}
+/*@keyframes circle3 {
+    0% {
+        background: #2d2d7a;
+    }
+    100% {
+        background: #40e9e2;
+    }
+}*/
+
+
+
+/*아이폰xr*/
+@media screen and (max-width:460px) {
+    /*헤더영역*/
+    .header {
+        height: 57px;
+        box-shadow: 0px 2px 15px 0px rgba(0, 0, 0, 0.04);
+    }
+    .logo_contaniner {
+        width: 140px;
+        height: 32px;
+    }
+    .logo_contaniner .logo {
+        margin-top: 10px;
+    }
+    .btn_alarm {
+        right: 20.5px;
+        width: 26px;
+        height: 26px;
+    }
+    .logo_contaniner2 {
+        font-size: 20px;
+        line-height: 57.5px;
+    }
+    .icon_inquiry {
+        right: 21px;
+        width: 22.5px;
+        height: 22.5px;
+    }
+    
+    /*뒤로가기버튼 영역*/
+    .btn_back {
+        width: 31px;
+        height: 22px;
+        left: 21px;
+    }
+    
+    /*하단메뉴영역*/
+    .bottom_menu_wrap {
+        border-radius: 30.5px 30.5px 0 0;
+        box-shadow: 0px 2px 15px 0px rgba(0, 0, 0, 0.2);
+        padding: 21.5px 33px 43.5px;
+    }
+    .icon_wrap {
+        height: 67.5px;
+    }
+    .icon_home {
+        width: 27.5px;
+        height: 24px;
+    }
+    .icon_trading {
+        width: 67.5px;
+        height: 67.5px;
+    }
+    .icon_history {
+        width: 67.5px;
+        height: 67.5px;
+    }
+    .icon_my {
+        width: 26.5px;
+        height: 26.5px;
+    }
+    .menu_txt {
+        font-size: 14px;
+        margin-top: 10px;
+    }
+    
+    /*메인메뉴영역*/
+    .menu_header {
+        height: 57.5px;
+        line-height: 57.5px;
+    }
+    .menu_title {
+        font-size: 20px;
+    }
+    .btn_close {
+        right: 21px;
+        width: 24px;
+        height: 24px;
+    }
+    .top_btn {
+        height: 111px;
+        border-bottom: 1px solid #eaeaea;
+        line-height: 111px;
+        margin-top: 57.5px;
+    }
+    .login, .join {
+        width: 150px;
+        height: 40.5px;
+        line-height: 40.5px;
+        border-radius: 20px;
+        font-size: 13px;        
+        box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.08);
+    }
+    .join {
+        margin-left: 15px;
+    }
+    .my_page, .happyone {
+        padding: 27.5px 17px;
+        font-size: 13.5px;
+    }
+    .my_icon {
+        width: 26px;
+        height: 26px;
+    }
+    .happy_icon {
+        width: 27px;
+        height: 28px;
+    }
+    .my_title, .happy_title {
+        margin-left: 9px;
+    }
+    .my_menu, .happy_menu {
+        margin-top: 23px;
+    }
+    .li_com ~ .li_com {
+        margin-top: 21.5px;
+    }
+    .a_com2 {
+        padding-left: 41.5px;
+    }
+    .line2 {
+        width: 1px;
+        height: 9.5px;
+    }
+    .menu_footer {
+        margin: 82px 0 0px;
+        padding: 0 0 96px;
+    }
+    .footer_logo {
+        width: 140.5px;
+        height: 32.5px;
+    }
+    .email {
+        font-size: 12.5px;
+        margin-top: 20px;
+    }
+    .terms {
+        font-size: 13.5px;
+        margin-top: 39.5px;
+    }
+    .terms_com ~ .terms_com {
+        margin-left: 40px;
+    }
+    .terms_com > .terms_arrow {
+        width: 9.5px;
+        height: 6px;
+        margin-left: 5.5px;
+    }
+    /*알람모달 영역*/
+    .alarm_modal {
+        border-radius: 25px;
+        height: 500px;
+    }
+    .alarm_title {
+        font-size: 20px;
+        margin-top: 40.5px;
+    }
+    .alarm_close {
+        right: 25.5px;
+        top: 23px;
+        width: 23.5px;
+        height: 23.5px;
+    }
+    .alarm_list {
+        height: 300px;
+        margin-top: 20px;
+    }
+    .alarm_txt {
+        font-size: 14px;
+        line-height: 22px;
+        margin-top: 13px;
+    }
+    .alarm_com {
+        padding: 26px 25.5px 47px 29.5px;
+        border-top: 1px solid #e0e0e0;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    .alarm_com ~ .alarm_com {
+        margin-top: 7px;
+    }
+    .alarm_time {
+        font-size: 12px;
+    }
+    .icon_alarm {
+        width: 18px;
+        height: 16.5px;
+        margin-bottom: 5px;
+        top: 8px;
+    }
+    .alarm_txt {
+        font-size: 14px;
+        margin-left: 5.5px;
+    }
+    
+    /*매매시작의 하단 다음버튼*/
+    .btn_next {
+        height: 80px;
+        font-size: 16px;
+    }
+    .icon_next {
+        width: 24px;
+        height: 24px;
+        right: 49px;
+    }
+    
+    /*로딩*/
+    .loading_wrap {
+        width: 192px;
+        height: 128px;
+        border-radius: 18.5px;
+        padding: 45.5px 32px 39.5px;
+        box-shadow: 0px 1px 11px 0px rgba(0, 0, 0, 0.4);
+    }
+    .circle {
+        width: 12px;
+        height: 12px;
+    }
+    .circle ~ .circle {
+        margin-left: 10px;
+    }
+    .loading_txt {
+        font-size: 12px;
+        margin-top: 15px;
+    }
+}

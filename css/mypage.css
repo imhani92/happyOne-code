@@ -1,0 +1,343 @@
+/*수정*/
+/*반응형 수정은 반응형 영역에 '추가' 또는 '수정'이라고 표시함!*/
+.myinfo_wrap {
+    background: #f2f2f2;
+    padding: 100px 0 30px; /*167.5px 0 52.5px;*/
+    border-bottom: 2px solid #e0e0e0;
+}
+.myinfo_box {
+    width: 90%;
+    border-radius: 41.5px;
+    box-shadow: 0px 3px 62px 0px rgba(0, 0, 0, 0.08);
+    margin: 0 auto;
+    background: #fff;
+    padding: 36.5px 0 42px; /*56.5px 0 62px*/
+    box-sizing: border-box;
+}
+.nickname_box {
+    border-bottom: 2px solid #e0e0e0;
+    padding: 0 60px 36.5px; /*0 60px 56.5px*/
+    position: relative;
+}
+.numinfo_box {
+    padding: 40px 60px 0; /*70px 60px 0*/
+}
+.user_icon {
+    display: inline-block;
+    background: url(../images/icon_user.png) no-repeat 50% / cover;
+    width: 32px; /*52*/
+    height: 32px; /*52*/
+    position: relative;
+    top: 8px; /*14*/
+}
+.nickname {
+    font-size: 20px; /*30*/
+    font-weight: bold;
+    color: #222225;
+    margin-left: 5px; /*10*/
+}
+.go_history {
+    position: absolute;
+    right: 64px;
+    top: 0px; /*15*/
+    background: #e0e0e0;
+    color: #4f4f4f;
+    font-size: 18px; /*25*/
+    font-weight: bold;
+    border-radius: 25px;
+    width: 100px; /*125*/
+    height: 40px; /*50*/
+    line-height: 40px; /*50*/
+    text-align: center;
+}
+.numinfo_li {
+    font-size: 18px; /*25*/
+    display: flex;
+    justify-content: space-between;
+}
+.numinfo_li ~ .numinfo_li {
+    margin-top: 22px; /*32*/
+}
+.btn_charge {
+    display: inline-block;
+    color: #4f4f4f;
+    font-weight: bold;
+    width: 90px; /*100*/
+    height: 40px; /*50*/
+    border-radius: 18px; /*25*/
+    background: #e0e0e0;
+    text-align: center;
+    line-height: 40px; /*48*/
+    margin-left: 13.5px;
+}
+.api_wrap {
+    padding: 37.5px 59px 31.5px; /*67.5px 69px 61.5px*/
+    margin-bottom: 426.5px;
+    border-bottom: 2px solid #e0e0e0;
+}
+.api_box {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px; /*30*/
+    font-weight: bold;
+    color: #101010;
+}
+.btn_api {
+    border: none;
+    background: #2d2d7a;
+    color: #fff;
+    font-size: 18px; /*25*/
+    font-weight: bold;
+    width: 95px; /*140*/
+    height: 46px; /*60*/
+    border-radius: 30px;
+    position: relative;
+    bottom: 5px;
+}
+.api_explan {
+    font-size: 17px; /*24*/
+    font-weight: 400;
+    color: #505050;
+    /*margin-top: 22px;*/ /*삭제*/
+}
+.api_regi {
+    position: fixed;
+    left: 0;
+    bottom: -100%;
+    z-index: 50;
+    width: 100%;
+    border-radius: 55px 55px 0 0;
+    background: #fff;
+    padding: 80px 130px 80px; /*135px 73.5px 224px*/
+    box-sizing: border-box;
+    transition: .3s;
+}
+.api_close {
+    position: absolute;
+    background: url(../images/main_menu_close.png) no-repeat 50% / cover;
+    width: 27px; /*47*/
+    height: 27px; /*47*/ 
+    right: 59px; /*79*/
+    top: 43.5px; /*63.5*/
+}
+.api_title {
+    color: #2b2b2b;
+    font-size: 24px; /*34*/
+    font-weight: bold;
+}
+.btn_manual {
+    border: none;
+    font-size: 18px; /*25*/
+    font-weight: bold;
+    color: #4f4f4f;
+    background: #e0e0e0;
+    width: 100px; /*125*/
+    height: 40px; /*50*/
+    border-radius: 25px;
+    margin: 0 14px 16px 11px; /*0 20px 28px 20px*/
+    position: relative;
+    bottom: 4px;
+}
+.api_modify > .btn_manual {
+    /*margin: 0 20px 28px 20px;*/ /*삭제*/
+}
+.existing_key {
+    color: #505050;
+    font-size: 17px; /*24*/
+    margin-bottom: 37px; /*47*/
+}
+.key_input {
+    border: none;
+    border-bottom: 3px solid #242043;
+    width: 100%;
+    padding: 21px 100px 21px 25px; /*21px 110px 21px 40px;*/
+    box-sizing: border-box;
+    font-size: 18px; /*26*/
+    color: #505050;
+    font-weight: 500;
+}
+.btn_copy {
+    position: absolute;
+    right: 31.5px; /*51.5*/
+    bottom: 17px;
+    background: url(../images/icon_copy.png) no-repeat 50% / cover;
+    width: 22px; /*32*/
+    height: 22px; /*32*/
+}
+.key_box ~ .key_box {
+    margin-top: 45px; /*85*/
+}
+.btn_confirm {
+    border: none;
+    width: 100%;
+    height: 70px; /*104.5*/
+    background: #242042;
+    border-radius: 52px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 20px; /*30*/
+    margin-top: 70px; /*109.5*/
+}
+
+
+
+
+
+
+
+
+/*-------------------------*/
+.numinfo_li1 {
+    position: relative;
+    top: 12px;
+}
+.numinfo_name {
+    color: #222225;
+}
+.numinfo_num {
+    color: #505050;
+    font-weight: bold;
+}
+
+/*api등록 영역 (api등록버튼 클릭시)*/
+.api_regi.show {
+    bottom: 0;
+}
+.key_box {
+    position: relative;
+}
+.key_input:focus {
+    outline: none;
+}
+.key_input::placeholder {
+    color: #505050;
+    font-weight: 500;
+}
+
+/*api수정 영역*/
+
+
+@media screen and (max-width:460px) {
+    .myinfo_wrap {
+        padding: 83.5px 0 26px;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    .myinfo_box {
+        border-radius: 20.5px;
+        padding: 28px 0 31px;
+    }
+    .nickname_box {
+        border-bottom: 1px solid #e0e0e0;
+        padding: 0 30px 28px;
+    }
+    .numinfo_box {
+        padding: 35px 30px 0;
+    }
+    .user_icon {
+        width: 26px;
+        height: 26px;
+        top: 7px;
+    }
+    .nickname {
+        font-size: 15px;
+        margin-left: 5px;
+    }
+    .go_history {
+        right: 32px;
+        top: 7.5px;
+        font-size: 12.5px;
+        border-radius: 12.5px;
+        width: 62.5px;
+        height: 25px;
+        line-height: 25px;
+    }
+    .numinfo_li {
+        font-size: 12.5px;
+    }
+    .numinfo_li ~ .numinfo_li {
+        margin-top: 16px;
+    }
+    .numinfo_li1 {
+        top: 6px;
+    }
+    .btn_charge {
+        width: 50px;
+        height: 25px;
+        border-radius: 12.5px;
+        line-height: 24px;
+        margin-left: 6.5px;
+    }
+    .api_wrap {
+        padding: 33.5px 34.5px 30.5px;
+        margin-bottom: 213px;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    .api_box {
+        font-size: 15px;
+    }
+    .btn_api {
+        font-size: 12.5px;
+        width: 70px;
+        height: 30px;
+        border-radius: 15px;
+    }
+    .api_explan {
+        font-size: 12px;
+        margin-top: 11px;
+    }
+    .br {
+        display: block;
+    }
+    
+    /*api등록 영역 (api등록버튼 클릭시)*/
+    .api_regi {
+        border-radius: 27.5px 27.5px 0 0;
+        padding: 67.5px 36.5px 112px;
+    }
+    .api_close {
+        width: 23.5px;
+        height: 23.5px;
+        right: 39.5px;
+        top: 31.5px;
+    }
+    .api_title {
+        font-size: 17px;
+    }
+    .btn_manual {
+        font-size: 12.5px;
+        width: 62.5px;
+        height: 25px;
+        border-radius: 12.5px;
+        margin: 0 10px 30px 10px;
+        bottom: 2px /*추가*/
+    }
+    .key_box ~ .key_box {
+        margin-top: 42.5px;
+    }
+    .key_input {
+        border-bottom: 1.5px solid #242043;
+        padding: 10.5px 55px 10.5px 20px;
+        font-size: 13px;
+    }
+    .btn_copy {
+        right: 25.5px;
+        bottom: 8.5px;
+        width: 16px;
+        height: 16px;
+    }
+    .btn_confirm {
+        height: 52px;
+        border-radius: 26px;
+        font-size: 15px;
+        margin-top: 54.5px;
+    }
+    
+    /*api수정 영역*/
+    .api_modify > .btn_manual {
+        margin: 0 10px 14px 10px;
+    }
+    .existing_key {
+        font-size: 12px;
+        margin-bottom: 23.5px;
+    }
+}

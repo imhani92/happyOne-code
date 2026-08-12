@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+        <title>해피원</title>
+        <!--css-->
+        <link href="css/common.css" rel="stylesheet">
+        <link href="css/service_com.css" rel="stylesheet">
+        <link href="css/inquiry_com.css" rel="stylesheet">
+        <link href="css/inquiry_write.css" rel="stylesheet">
+        <!--js-->
+        <script src="js/jquery-3.5.1.min.js"></script>
+        <script src="js/common.js"></script>
+    </head>
+    <body>
+        <!--헤더영역-->
+        <div class="header">
+            <div class="btn_back"></div>
+            <h1 class="logo_contaniner2">
+                고객센터
+            </h1>
+            <em class="icon_inquiry"></em>
+        </div>
+        
+        <!--문의내역작성 영역-->
+        <div class="tab_wrap">
+            <a href="notice.html" class="tab_menu notice">공지사항</a>
+            <a href="inquiry.html" class="tab_menu inquiry">1:1문의</a>
+            <a href="faq.html" class="tab_menu faq">F&amp;Q</a>
+        </div>
+        <div class="inquiry_wrap">
+            <div class="title_txt_wrap">
+                <h2 class="inq_title">1:1문의하기</h2>
+                <p class="sub_txt">해피원 서비스에 대해 궁금하신 점이 있으신가요?<br>문의해주시면 친절히 답변 드리겠습니다.</p>
+            </div>
+            <div class="inquiry_line"></div>
+            <div class="input_area">
+                <div class="input_com type">
+                    <span class="com_txt type_txt">문의 유형</span>
+                    <div class="selec_wrap">
+                        <select class="select">
+                            <option class="op">문의유형을 선택해 주세요.</option>
+
+                        </select>
+                        <i class="icon_down"></i>
+                    </div>
+                </div>
+                <div class="input_com type">
+                    <span class="com_txt type_txt">문의 제목</span>
+                    <input type="text" class="title_input" placeholder="제목을 입력해 주세요.">
+                </div>
+                <textarea class="textarea"></textarea>
+            </div>
+        </div>
+        <button class="btn_upload">문의등록</button>
+        
+        <!--로딩페이지-->
+        <div class="loading_wrap">
+            <div class="circle_box">
+                <span class="circle circle1"></span>
+                <span class="circle circle2"></span>
+                <span class="circle circle3"></span>
+            </div>
+            <p class="loading_txt">Loading...</p>
+        </div>
+        <div class="alarm_black"></div>
+    </body>
+</html> 

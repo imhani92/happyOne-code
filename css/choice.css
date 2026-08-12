@@ -1,0 +1,215 @@
+/*수정 영역*/
+.choice_wrap {
+    background: #f2f2f2;
+    height: 100vh;
+    width: 100%;
+    padding-top: 110px; /*167.5*/
+}
+.coin_info_box {
+    border-radius: 41.5px;
+    background: #fff;
+    box-shadow: 0px 3px 62px 0px rgba(0, 0, 0, 0.08);
+    padding: 40px 89px 60px; /*66.5px 89px;*/
+    width: 90%;
+    box-sizing: border-box;
+    margin: 0 auto;
+}
+.icon_XRP {
+    display: inline-block;
+    background: url(../images/icon_xrp.png) no-repeat 50% / cover;
+    width: 44px; /*66*/
+    height: 44px; /*66*/
+    position: relative;
+    top: 20px;
+}
+.coin_name {
+    font-size: 20px; /*30*/
+    font-weight: bold;
+    color: #222225;
+    margin-left: 10px; /*16.5*/
+    position: relative; /*추가*/
+    top: 7px; /*추가*/
+}
+.coin_type {
+    text-align: right;
+    font-size: 20px; /*30*/
+    font-weight: bold;
+    color: #505050;
+    position: absolute;
+    right: 0;
+    bottom: -5px; /*0*/
+}
+.coin_date {
+    width: 100%;
+    border-radius: 40px;
+    background: #e1f9f8;
+    padding: 10px 63px; /*26.5px 63px;*/
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 20px; /*30*/
+    color: #222225;
+    margin-top: 21.5px; /*31.5px*/
+}
+.order_info {
+    margin-top: 40px; /*60*/
+}
+.order_num {
+    margin-bottom: 23px; /*33*/
+}
+.info_txt {
+    font-size: 20px; /*30*/
+    font-weight: bold;
+    color: #2d2d7a;
+}
+.info_num {
+    font-size: 21px; /*31*/
+    font-weight: bold;
+    color: #505050;
+}
+.rate_box {
+    width: 80%;
+    margin: 42.5px auto 0; /*72.5px auto 0;*/
+}
+.rate_txt, .rate_date {
+    font-size: 20px; /*30*/
+    color: #101010;
+}
+.icon_refresh {
+    display: inline-block;
+    background: url(../images/icon_update.png) no-repeat 50% / cover;
+    width: 20px; /*36*/
+    height: 20px; /*36*/
+    vertical-align: sub;
+}
+.profit_txt {
+    font-size: 20px; /*30*/
+    color: #505050;
+    margin-bottom: 12px;
+}
+.profit_com {
+    font-weight: 900;
+    font-size: 20px; /*30*/
+    text-align: right;
+}
+
+
+
+
+
+
+
+
+
+/*-------------------------*/
+.coin_info {
+    position: relative;
+}
+.order_num, .order_amount {
+    display: flex;
+    justify-content: space-between;
+}
+.normal {
+    font-style: normal;
+}
+.rate_title {
+    display: flex;
+    justify-content: space-between;
+}
+.rate_txt {
+    font-weight: bold;
+    margin-left: 20px;
+}
+.rate_date {
+    margin-right: 20px;
+}
+.profit_wrap {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.profit_num, .profit_rate {
+    width: 45%;
+    background: #fff;
+    border-radius: 11px;
+    box-shadow: 0px 0px 24px 0px rgba(0, 0, 0, 0.13);
+    padding: 33px 40px;
+    box-sizing: border-box;
+}
+.profit_num > .profit_com {
+    color: #05b2ac;
+}
+.profit_rate > .profit_com {
+    color: #c31844;
+}
+
+
+@media screen and (max-width:460px) {
+    .choice_wrap {
+        padding-top: 83.5px;
+    }
+    .coin_info_box {
+        border-radius: 20.5px;
+        padding: 33px 44.5px;
+    }
+    .icon_XRP {
+        width: 33px;
+        height: 33px;
+        top: 10px;
+    }
+    .coin_name {
+        font-size: 15px;
+        margin-left: 8px;
+    }
+    .coin_type {
+        font-size: 15px;
+    }
+    .coin_date {
+        border-radius: 20px;
+        padding: 13px 31.5px;
+        font-size: 13px;
+        margin-top: 15.5px;
+    }
+    .order_info {
+        margin-top: 30px;
+    }
+    .order_num {
+        margin-bottom: 16.5px;
+    }
+    .info_txt {
+        font-size: 15px;
+    }
+    .info_num {
+        font-size: 15.5px;
+    }
+    .rate_box {
+        margin: 36px auto 0;
+    }
+    .rate_txt, .rate_date {
+        font-size: 15px;
+    }
+    .rate_txt {
+        margin-left: 10px;
+    }
+    .rate_date {
+        margin-right: 10px;
+    }
+    .icon_refresh {
+        width: 18px;
+        height: 18px;
+    }
+    .profit_wrap {
+        margin-top: 15px;
+    }
+    .profit_num, .profit_rate {
+        border-radius: 5.5px;
+        padding: 16.5px 20px;
+    }
+    .profit_txt {
+        font-size: 15px;
+        margin-bottom: 6px;
+    }
+    .profit_com {
+        font-size: 15px;
+    }
+}
+

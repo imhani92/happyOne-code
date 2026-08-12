@@ -1,0 +1,264 @@
+/*수정 영역*/
+/*반응형 수정은 반응형 영역에 '추가' 또는 '수정'으로 표시했습니다.*/
+/*type.js에서 [슬라이드 js 영역 - 'spaceBetween']이 수정되었습니다.*/
+.type_wrap {
+    width: 100%;
+    padding: 0 125px 44px; /*0 53.5px 74px*/
+    margin: 110px auto 0; /*167.5px auto 0*/
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border-bottom: 2px solid #a7a7a7;
+    box-sizing: border-box;
+}
+.type_box {
+    width: 47%;
+    height: 240px; /*295.5px*/
+    background: #fafafa;
+    border-radius: 41.5px;
+    box-sizing: border-box;
+    position: relative;
+}
+.icon_chk {
+    position: absolute;
+    right: 21.5px;
+    top: 24.5px;
+    background: url(../images/icon_check_circle_gray.png) no-repeat 50% / cover;
+    width: 23px; /*41.5*/
+    height: 22px; /*40*/
+}
+.type_box1 > .icon_type, .type_box2 > .icon_type, .type_box3 > .icon_type, .type_box4 > .icon_type {
+    width: 80px; /*110*/
+    height: 80px; /*110*/
+    margin: 43px auto 0;
+}
+.type_txt {
+    text-align: center;
+    font-size: 22px; /*33*/
+    font-weight: bold;
+    color: #505050;
+    margin-top: 11px; /*15*/
+}
+.type_sub_txt {
+    color: #505050;
+    font-size: 18px; /*25*/
+    font-weight: 500;
+    text-align: center;
+    margin-top: 6px; /*8*/
+}
+.by_type {
+    background: #f2f2f2;
+    padding: 32px 125px 230px; /*52px 34px 300px*/
+    box-sizing: border-box;
+    overflow: hidden;
+}
+.title_box {
+    width: 100%;
+    height: 60px; /*80*/
+    background: linear-gradient(135deg, #2d2d7a 46%,#1fbbbf 100%);
+    border-radius: 40px;
+    color: #fff;
+    font-size: 20px; /*30*/
+    font-weight: 500;
+    text-align: center;
+    line-height: 60px; /*80*/
+}
+/*추가*/ .swiper-slide {
+    width: 100% !important;
+}
+.type_event {
+    padding: 23px 73px; /*50px 65px*/
+    box-sizing: border-box;
+    background: #fff;
+    border-radius: 41.5px;
+    box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.08);
+    display: flex;
+    justify-content: space-between;
+}
+.type_event ~ .type_event {
+    margin-top: 20px; /*50*/
+}
+.type_event.on {
+    border: 3px solid #242043;
+    padding: 20px 70px; /*47px 62px*/
+}
+.event_icon {
+    display: inline-block;
+    background: url(../images/icon_xrp.png) no-repeat 50% / cover;
+    width: 70px; /*102*/
+    height: 70px; /*102.5*/
+    position: relative; /*추가*/
+    top: 23px; /*추가*/
+}
+.event_txt {
+    color: #222225;
+    font-size: 24px; /*35*/
+    font-weight: bold;
+    position: relative;
+    bottom: 0px; /*30*/
+    left: 28px;
+}
+.event_right {
+    font-size: 24px; /*30*/
+    font-weight: bold;
+    color: #505050;
+    line-height: 112px;
+}
+.swiper-container-horizontal > .swiper-pagination-bullets .swiper-pagination-bullet {
+    margin: 0 8px; /*0 13px*/
+}
+.swiper-pagination-bullet {
+    width: 10px; /*17*/
+    height: 10px; /*17*/
+    background: #c1c1c1;
+    opacity: 1;
+}
+.swiper-pagination-bullet-active {
+    background: #fff;
+    width: 36.5px; /*46.5*/
+    height: 10px; /*17*/
+    border-radius: 8px;
+    box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.08);
+}
+
+
+
+
+
+
+
+/*-------------------------*/
+/*타입선택 영역*/
+.type_box.on {
+    background: #ebfafa;
+}
+.type_box3, .type_box4 {
+    margin-top: 47px;
+}
+.type_box.on > .icon_chk {
+    background: url(../images/icon_check_circle.png) no-repeat 50% / cover;
+}
+.type_box1 > .icon_type {
+    background: url(../images/type_A.png) no-repeat 50% / cover;
+}
+.type_box2 > .icon_type {
+    background: url(../images/type_B.png) no-repeat 50% / cover;
+}
+.type_box3 > .icon_type {
+    background: url(../images/type_C.png) no-repeat 50% / cover;
+}
+.type_box4 > .icon_type {
+    background: url(../images/type_D.png) no-repeat 50% / cover;
+}
+.type_box.on > .type_txt {
+    color: #2d2d7a;
+}
+
+/*타입별 추천종목영역*/
+.type_event.on .event_txt,
+.type_event.on .event_right {
+    color: #2d2d7a;
+}
+
+/*슬라이드 영역*/
+.mySwiper {
+    margin-top: 33.5px;
+    position: relative;
+}
+.swiper-container-horizontal > .swiper-pagination-bullets {
+    bottom: -64.5px;
+    z-index: 2;
+}
+
+@media screen and (max-width:460px) {
+    .type_wrap {
+        padding: 0 26.5px 37px;
+        margin: 83.5px auto 0;
+        border-bottom: 1px solid #a7a7a7;
+    }
+    .type_box {
+        height: 147.5px;
+        border-radius: 20.5px;
+    }
+    .type_box3, .type_box4 {
+        margin-top: 23.5px;
+    }
+    .icon_chk {
+        right: 10.5px;
+        top: 12px;
+        width: 20.5px;
+        height: 20px;
+    }
+    .type_box1 > .icon_type, .type_box2 > .icon_type, .type_box3 > .icon_type, .type_box4 > .icon_type {
+        width: 55px;
+        height: 55px;
+        margin: 21.5px auto 0;
+    }
+    .type_txt {
+        font-size: 16.5px;
+        margin-top: 7.5px;
+    }
+    .type_sub_txt {
+        font-size: 12.5px;
+        margin-top: 4px;
+    }
+    
+    /*타입별 추천종목영역*/
+    .by_type {
+        padding: 26px 17px 150px;
+    }
+    .title_box {
+        height: 40px;
+        border-radius: 20px;
+        font-size: 15px;
+        line-height: 40px;
+    }
+    .mySwiper {
+        margin-top: 16.5px;
+    }
+    .type_event {
+        padding: 25px 32.5px;
+        border-radius: 20.5px;
+    }
+    .type_event ~ .type_event {
+        margin-top: 25px;
+    }
+    .type_event.on {
+        border: 1px solid #242043;
+        padding: 24px 31.5px;
+    }
+    .event_icon {
+        width: 51px;
+        height: 51px;
+        top: 0; /*추가*/
+    }
+    .event_txt {
+        font-size: 17.5px;
+        bottom: 15px;
+        left: 14px;
+    }
+    .event_right {
+        font-size: 15px;
+        line-height: 56px;
+    }
+    
+    /*슬라이드 영역*/
+    .mySwiper {
+        margin-top: 16.5px;
+    }
+    .swiper-container-horizontal > .swiper-pagination-bullets {
+        bottom: -32px;
+    }
+    .swiper-container-horizontal > .swiper-pagination-bullets .swiper-pagination-bullet {
+        margin: 0 6.5px;
+    }
+    .swiper-pagination-bullet {
+        width: 8px;
+        height: 8px;
+    }
+    .swiper-pagination-bullet-active {
+        width: 23px;
+        height: 8px;
+        border-radius: 4px;
+    }
+}

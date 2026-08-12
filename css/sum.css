@@ -1,0 +1,19 @@
+/*수정 영역*/
+.tab_menu.sum {
+    border-bottom: 3px solid #2d2d7a;
+}
+
+
+/*-------------------------*/
+.btn_second {
+    margin-left: -20px;
+}
+
+@media screen and (max-width:460px) {
+    .tab_menu.sum {
+        border-bottom: 2.5px solid #2d2d7a;
+    }
+    .btn_second {
+        margin-left: -10px;
+    }
+}

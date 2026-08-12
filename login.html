@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+        <title>해피원</title>
+        <!--css-->
+        <link href="css/common.css" rel="stylesheet">
+        <link href="css/login.css" rel="stylesheet">
+        <!--js-->
+        <script src="js/jquery-3.5.1.min.js"></script>
+        <script src="js/common.js"></script>
+    </head>
+    <body>
+        <!--헤더영역-->
+        <div class="header">
+            <div class="btn_back"></div>
+            <h1 class="logo_contaniner">
+                <a href="main.html">
+                    <img src="images/logo.png" alt="로고" class="logo">
+                </a>
+            </h1>
+        </div>
+        
+        <!--로그인영역-->
+        <div class="login_wrap">
+            <div class="login_logo"></div>
+            <h2 class="login_title">로그인</h2>
+            <div class="login_input_wrap">
+                <label class="border1">
+                    <input type="text" placeholder="이메일" readonly class="email">
+                    <input type="text" class="email email_txt">
+                </label>
+                <label class="border1 border2">
+                    <input type="text" placeholder="비밀번호" readonly class="password">
+                    <input type="password" class="password password_txt">
+                </label>
+            </div>
+            <div class="txt_wrap">
+                <label class="save">
+                    <input type="checkbox" class="chk_box">
+                    <em class="chk_box2"></em>
+                    <span class="save_txt">이메일 저장</span>
+                </label>
+                <a href="" class="find_txt">비밀번호 찾기</a>
+            </div>
+            <a href="login.html" class="go go_login">로그인</a>
+            <a href="join.html" class="go go_join">회원가입</a>
+        </div>
+        
+        <!--로딩페이지-->
+        <div class="loading_wrap">
+            <div class="circle_box">
+                <span class="circle circle1"></span>
+                <span class="circle circle2"></span>
+                <span class="circle circle3"></span>
+            </div>
+            <p class="loading_txt">Loading...</p>
+        </div>
+        <div class="alarm_black"></div>
+    </body>
+</html> 

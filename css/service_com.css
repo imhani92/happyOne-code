@@ -1,0 +1,38 @@
+/*수정 영역*/
+.tab_wrap {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 70px; /*115*/
+    bottom: 0;
+    display: flex;
+    height: 100px; /*144*/
+    line-height: 100px; /*144*/
+    border-bottom: 2px solid #e0e0e0;
+    font-size: 20px; /*30*/
+    font-weight: bold;
+    color: #222225;
+    background: #fff;
+}
+
+
+
+
+/*---------------------------------*/
+
+.tab_wrap .tab_menu {
+    width: 50%;
+    text-align: center;
+    display: block;
+    cursor: pointer;
+}
+
+@media screen and (max-width:460px) {
+    .tab_wrap {
+        top: 57.5px;
+        height: 72px;
+        line-height: 72px;
+        border-bottom: 1px solid #e0e0e0;
+        font-size: 15px;
+    }
+}

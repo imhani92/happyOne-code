@@ -1,0 +1,44 @@
+/*수정 영역*/
+.tab_menu.inquiry {
+    border-bottom: 3px solid #2d2d7a;
+}
+.write_icon {
+    display: inline-block;
+    background: url(../images/icon_writer.png) no-repeat 50% / cover;
+    width: 23px; /*38*/
+    height: 26px; /*42*/
+    vertical-align: text-bottom;
+    margin-right: 5px;
+}
+/*삭제*/ /*.btn_write {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 160px;
+    background: #242043;
+    color: #fff;
+    font-weight: bold;
+    font-size: 32px;
+    line-height: 160px;
+    text-align: center;
+    border: none;
+}*/
+
+
+/*---------------------------------*/
+@media screen and (max-width:460px) {
+    .tab_menu.inquiry {
+        border-bottom: 2.5px solid #2d2d7a;
+    }
+    .btn_write {
+        height: 80px;
+        font-size: 16px;
+        line-height: 80px;
+    }
+    .write_icon {
+        width: 19px;
+        height: 21px;
+        margin-right: 2.5px;
+    }
+}
